@@ -1,0 +1,67 @@
+[
+  {
+    "fold": 0,
+    "candidate_mae": {
+      "spline_ridge_10.0": 2.196592898288037,
+      "spline_ridge_100.0": 2.2401066662784412,
+      "spline_ridge_1000.0": 2.465984088582352
+    },
+    "selected": "spline_ridge_10.0",
+    "radius95": 5.831653511526747,
+    "referral_threshold": 11.335106839069812,
+    "n_calibration": 119,
+    "n_calibration_positive": 28
+  },
+  {
+    "fold": 1,
+    "candidate_mae": {
+      "spline_ridge_10.0": 2.315860382059917,
+      "spline_ridge_100.0": 2.297455053748834,
+      "spline_ridge_1000.0": 2.4942969711626883
+    },
+    "selected": "spline_ridge_100.0",
+    "radius95": 5.886303397005442,
+    "referral_threshold": 10.323748900517325,
+    "n_calibration": 119,
+    "n_calibration_positive": 27
+  },
+  {
+    "fold": 2,
+    "candidate_mae": {
+      "spline_ridge_10.0": 2.2549398175419526,
+      "spline_ridge_100.0": 2.253393072264658,
+      "spline_ridge_1000.0": 2.4994845781577393
+    },
+    "selected": "spline_ridge_100.0",
+    "radius95": 6.078925196298975,
+    "referral_threshold": 12.240660350214949,
+    "n_calibration": 119,
+    "n_calibration_positive": 27
+  },
+  {
+    "fold": 3,
+    "candidate_mae": {
+      "spline_ridge_10.0": 2.136449581174166,
+      "spline_ridge_100.0": 2.2121977954833074,
+      "spline_ridge_1000.0": 2.5072246048532327
+    },
+    "selected": "spline_ridge_10.0",
+    "radius95": 5.544949762153095,
+    "referral_threshold": 9.718538793021917,
+    "n_calibration": 119,
+    "n_calibration_positive": 32
+  },
+  {
+    "fold": 4,
+    "candidate_mae": {
+      "spline_ridge_10.0": 2.435800738286639,
+      "spline_ridge_100.0": 2.293628691141478,
+      "spline_ridge_1000.0": 2.404889368625597
+    },
+    "selected": "spline_ridge_100.0",
+    "radius95": 5.593798097820359,
+    "referral_threshold": 10.206201902179641,
+    "n_calibration": 119,
+    "n_calibration_positive": 30
+  }
+]

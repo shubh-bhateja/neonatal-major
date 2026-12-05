@@ -1,0 +1,32 @@
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep seed=0 fold=0 chosen=fusion_nn_160 MAE=2.509 R2=0.578 elapsed=29s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep seed=0 fold=1 chosen=fusion_nn_160 MAE=2.889 R2=0.574 elapsed=31s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep seed=0 fold=2 chosen=fusion_nn_80 MAE=2.639 R2=0.596 elapsed=34s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep seed=0 fold=3 chosen=fusion_nn_160 MAE=2.758 R2=0.537 elapsed=37s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep seed=0 fold=4 chosen=ridge_1000 MAE=2.671 R2=0.547 elapsed=38s
+COMPLETE deep {"mae": 2.6932465436331436, "r2": 0.5689308859108253, "coverage95": 0.9421265141318977, "sensitivity": 0.9336734693877551, "specificity": 0.4954296160877514}
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep_colour seed=0 fold=0 chosen=fusion_nn_160 MAE=2.205 R2=0.667 elapsed=3s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep_colour seed=0 fold=1 chosen=ridge_1000 MAE=2.373 R2=0.704 elapsed=5s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep_colour seed=0 fold=2 chosen=fusion_nn_160 MAE=2.178 R2=0.713 elapsed=7s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep_colour seed=0 fold=3 chosen=fusion_nn_80 MAE=2.469 R2=0.620 elapsed=9s
+/Users/shubhbhateja/Documents/Codex/2026-12-05/https-github-com-shubh-bhateja-neonatal/work/venv/lib/python3.11/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+deep_colour seed=0 fold=4 chosen=ridge_1000 MAE=2.273 R2=0.656 elapsed=10s
+COMPLETE deep_colour {"mae": 2.299386426797014, "r2": 0.6757299774503299, "coverage95": 0.9488559892328399, "sensitivity": 0.9489795918367347, "specificity": 0.4844606946983547}

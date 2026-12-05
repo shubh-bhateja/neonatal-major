@@ -1,0 +1,60 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796218746.163547  628332 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796218748.288617  628332 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1796218764.642257  628332 util.cc:131] oneDNN supports DT_HALF only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+49/49 - 84s - 2s/step - loss: 9.3995 - mae: 5.6251 - val_loss: 5.6445 - val_mae: 3.6952 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 27s - 557ms/step - loss: 6.7951 - mae: 4.3065 - val_loss: 6.0063 - val_mae: 3.9148 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 19s - 387ms/step - loss: 6.4211 - mae: 4.1179 - val_loss: 5.2012 - val_mae: 3.4669 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 30s - 613ms/step - loss: 5.9430 - mae: 3.8684 - val_loss: 6.1529 - val_mae: 3.9707 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 28s - 571ms/step - loss: 5.8007 - mae: 3.7982 - val_loss: 4.6265 - val_mae: 3.1948 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 28s - 565ms/step - loss: 5.4199 - mae: 3.6071 - val_loss: 4.5640 - val_mae: 3.1706 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 18s - 374ms/step - loss: 5.2765 - mae: 3.5237 - val_loss: 5.1245 - val_mae: 3.4279 - learning_rate: 0.0010
+Epoch 8/15
+49/49 - 28s - 567ms/step - loss: 5.0617 - mae: 3.4087 - val_loss: 4.1979 - val_mae: 2.9817 - learning_rate: 0.0010
+Epoch 9/15
+49/49 - 18s - 371ms/step - loss: 5.0173 - mae: 3.3747 - val_loss: 4.0657 - val_mae: 2.8816 - learning_rate: 0.0010
+Epoch 10/15
+49/49 - 28s - 581ms/step - loss: 4.7947 - mae: 3.2674 - val_loss: 3.9971 - val_mae: 2.8472 - learning_rate: 0.0010
+Epoch 11/15
+49/49 - 29s - 584ms/step - loss: 4.6407 - mae: 3.1836 - val_loss: 4.9145 - val_mae: 3.3424 - learning_rate: 0.0010
+Epoch 12/15
+49/49 - 31s - 630ms/step - loss: 4.5603 - mae: 3.1420 - val_loss: 3.8938 - val_mae: 2.8013 - learning_rate: 0.0010
+Epoch 13/15
+49/49 - 28s - 571ms/step - loss: 4.7188 - mae: 3.2264 - val_loss: 3.9210 - val_mae: 2.8166 - learning_rate: 0.0010
+Epoch 14/15
+49/49 - 29s - 584ms/step - loss: 4.4241 - mae: 3.0789 - val_loss: 3.7678 - val_mae: 2.7401 - learning_rate: 0.0010
+Epoch 15/15
+49/49 - 29s - 585ms/step - loss: 4.5151 - mae: 3.1164 - val_loss: 4.1229 - val_mae: 2.9208 - learning_rate: 0.0010
+Epoch 1/60
+49/49 - 200s - 4s/step - loss: 5.7321 - mae: 3.7447 - val_loss: 3.5687 - val_mae: 2.6110 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 49s - 991ms/step - loss: 4.1663 - mae: 2.9278 - val_loss: 3.9853 - val_mae: 2.8344 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 60s - 1s/step - loss: 3.8414 - mae: 2.7582 - val_loss: 3.4234 - val_mae: 2.5367 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 66s - 1s/step - loss: 3.9965 - mae: 2.8408 - val_loss: 3.1249 - val_mae: 2.3842 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 58s - 1s/step - loss: 3.7984 - mae: 2.7368 - val_loss: 3.3408 - val_mae: 2.5155 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 49s - 999ms/step - loss: 3.5723 - mae: 2.6098 - val_loss: 4.2132 - val_mae: 2.9721 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 47s - 969ms/step - loss: 3.5494 - mae: 2.5954 - val_loss: 3.7557 - val_mae: 2.7430 - learning_rate: 1.0000e-04
+Epoch 8/60
+49/49 - 48s - 980ms/step - loss: 3.4694 - mae: 2.5617 - val_loss: 3.8075 - val_mae: 2.7620 - learning_rate: 1.0000e-04
+Epoch 9/60
+49/49 - 48s - 987ms/step - loss: 3.3174 - mae: 2.4771 - val_loss: 3.1019 - val_mae: 2.3719 - learning_rate: 5.0000e-05
+Epoch 10/60
+49/49 - 49s - 1s/step - loss: 3.4199 - mae: 2.5337 - val_loss: 3.5941 - val_mae: 2.6467 - learning_rate: 5.0000e-05
+Epoch 11/60
+49/49 - 48s - 979ms/step - loss: 3.4554 - mae: 2.5636 - val_loss: 3.2469 - val_mae: 2.4672 - learning_rate: 5.0000e-05
+Epoch 12/60

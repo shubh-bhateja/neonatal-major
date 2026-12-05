@@ -1,0 +1,34 @@
+{
+ "baby": "0654",
+ "predicted_tsb": 5.74,
+ "likely_blood_tsb_95pct": [
+  0.1,
+  11.8
+ ],
+ "risk": "Low",
+ "blood_test_recommended": false,
+ "flag": "no blood test by the screening rule (pred < 11.8)",
+ "per_photo": [
+  4.05,
+  6.01,
+  7.17
+ ],
+ "photo_disagreement_sd": 1.58,
+ "blood_tsb": 6.6,
+ "prediction_without_clinical": 8.66,
+ "prediction_from_clinical_only": 8.27,
+ "clinical_contribution": {
+  "gestational_age": 0.6330814361572266,
+  "age_days": -3.476508140563965,
+  "weight": 0.27136945724487305,
+  "male": -0.004373073577880859
+ },
+ "yellowness_response": {
+  "-10": -3.6715633869171143,
+  "-5": -2.844416618347168,
+  "0": 0.0,
+  "5": 3.7188825607299805,
+  "10": 6.73507022857666
+ },
+ "note": "NOTE: this baby was in the final model's training data; use CV results for honest accuracy."
+}

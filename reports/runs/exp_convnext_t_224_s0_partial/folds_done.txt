@@ -1,0 +1,3 @@
+fold 0 done 506s  MAE 2.307
+fold 1 done 1023s  MAE 2.434
+fold 2 done 1782s  MAE 2.598

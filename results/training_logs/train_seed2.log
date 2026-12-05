@@ -1,0 +1,36 @@
+age seed=2 fold=0 chosen=hgb_7 MAE=2.612 R2=0.546 elapsed=1s
+age seed=2 fold=1 chosen=hgb_7 MAE=3.204 R2=0.325 elapsed=2s
+age seed=2 fold=2 chosen=hgb_7 MAE=3.292 R2=0.405 elapsed=3s
+age seed=2 fold=3 chosen=hgb_15 MAE=2.872 R2=0.507 elapsed=3s
+age seed=2 fold=4 chosen=hgb_7 MAE=2.875 R2=0.412 elapsed=4s
+COMPLETE age {"mae": 2.9713521205867646, "r2": 0.44229038184135283, "coverage95": 0.9488559892328399, "sensitivity": 0.9438775510204082, "specificity": 0.3180987202925046}
+clinical seed=2 fold=0 chosen=hgb_7 MAE=2.616 R2=0.540 elapsed=1s
+clinical seed=2 fold=1 chosen=hgb_7 MAE=2.966 R2=0.391 elapsed=2s
+clinical seed=2 fold=2 chosen=hgb_15 MAE=3.330 R2=0.403 elapsed=2s
+clinical seed=2 fold=3 chosen=hgb_7 MAE=2.795 R2=0.525 elapsed=3s
+clinical seed=2 fold=4 chosen=hgb_7 MAE=2.783 R2=0.450 elapsed=3s
+COMPLETE clinical {"mae": 2.8981844810909965, "r2": 0.4635887379705703, "coverage95": 0.9663526244952894, "sensitivity": 0.9438775510204082, "specificity": 0.3491773308957952}
+colour seed=2 fold=0 chosen=hgb_15 MAE=2.519 R2=0.592 elapsed=1s
+colour seed=2 fold=1 chosen=extra_trees MAE=2.439 R2=0.632 elapsed=2s
+colour seed=2 fold=2 chosen=rbf MAE=2.307 R2=0.718 elapsed=3s
+colour seed=2 fold=3 chosen=rbf MAE=2.171 R2=0.696 elapsed=3s
+colour seed=2 fold=4 chosen=extra_trees MAE=2.226 R2=0.646 elapsed=4s
+COMPLETE colour {"mae": 2.3327098067479537, "r2": 0.6618649811213714, "coverage95": 0.9407806191117093, "sensitivity": 0.9591836734693877, "specificity": 0.46617915904936014}
+fusion seed=2 fold=0 chosen=hgb_7 MAE=2.211 R2=0.694 elapsed=1s
+fusion seed=2 fold=1 chosen=extra_trees MAE=2.356 R2=0.654 elapsed=2s
+fusion seed=2 fold=2 chosen=hgb_7 MAE=2.204 R2=0.744 elapsed=4s
+fusion seed=2 fold=3 chosen=hgb_7 MAE=2.105 R2=0.715 elapsed=4s
+fusion seed=2 fold=4 chosen=hgb_15 MAE=2.070 R2=0.703 elapsed=5s
+COMPLETE fusion {"mae": 2.189638865583491, "r2": 0.7061460170028961, "coverage95": 0.9434724091520862, "sensitivity": 0.9489795918367347, "specificity": 0.56672760511883}
+multiview seed=2 fold=0 chosen=hgb_15 MAE=2.202 R2=0.697 elapsed=3s
+multiview seed=2 fold=1 chosen=hgb_7 MAE=2.267 R2=0.644 elapsed=5s
+multiview seed=2 fold=2 chosen=hgb_7 MAE=2.151 R2=0.741 elapsed=7s
+multiview seed=2 fold=3 chosen=hgb_15 MAE=2.182 R2=0.694 elapsed=11s
+multiview seed=2 fold=4 chosen=hgb_15 MAE=2.138 R2=0.673 elapsed=14s
+COMPLETE multiview {"mae": 2.1880957518128312, "r2": 0.694326661745754, "coverage95": 0.9434724091520862, "sensitivity": 0.9642857142857143, "specificity": 0.5027422303473492}
+multiview_lds seed=2 fold=0 chosen=hgb_7 MAE=2.181 R2=0.702 elapsed=25s
+multiview_lds seed=2 fold=1 chosen=hgb_15 MAE=2.299 R2=0.637 elapsed=51s
+multiview_lds seed=2 fold=2 chosen=hgb_7 MAE=2.115 R2=0.750 elapsed=76s
+multiview_lds seed=2 fold=3 chosen=hgb_15 MAE=2.168 R2=0.682 elapsed=101s
+multiview_lds seed=2 fold=4 chosen=hgb_7 MAE=2.209 R2=0.667 elapsed=125s
+COMPLETE multiview_lds {"mae": 2.194560757975068, "r2": 0.6923609928040516, "coverage95": 0.9502018842530283, "sensitivity": 0.9489795918367347, "specificity": 0.5393053016453382}

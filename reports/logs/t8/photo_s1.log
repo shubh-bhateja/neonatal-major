@@ -1,0 +1,477 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796225595.048987 1521124 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796225595.897081 1521124 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1796225601.597495 1521124 util.cc:131] oneDNN supports DT_HALF only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+dataset: 2205 photos, 743 babies (30 duplicate photos dropped)
+Epoch 1/15
+49/49 - 9s - 189ms/step - loss: 8.9994 - mae: 5.4161 - val_loss: 7.0141 - val_mae: 4.4263 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 1s - 27ms/step - loss: 6.5275 - mae: 4.1657 - val_loss: 6.4072 - val_mae: 4.1177 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 1s - 26ms/step - loss: 6.2157 - mae: 4.0103 - val_loss: 6.0948 - val_mae: 3.9594 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 1s - 24ms/step - loss: 5.9048 - mae: 3.8441 - val_loss: 5.7327 - val_mae: 3.7664 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 1s - 24ms/step - loss: 5.8168 - mae: 3.8117 - val_loss: 5.4894 - val_mae: 3.6524 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 1s - 26ms/step - loss: 5.6577 - mae: 3.7219 - val_loss: 5.1929 - val_mae: 3.4827 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 1s - 24ms/step - loss: 5.7595 - mae: 3.7778 - val_loss: 5.6489 - val_mae: 3.7064 - learning_rate: 0.0010
+Epoch 8/15
+49/49 - 1s - 27ms/step - loss: 5.5229 - mae: 3.6482 - val_loss: 5.1287 - val_mae: 3.4702 - learning_rate: 0.0010
+Epoch 9/15
+49/49 - 1s - 26ms/step - loss: 5.6038 - mae: 3.6954 - val_loss: 4.9919 - val_mae: 3.3973 - learning_rate: 0.0010
+Epoch 10/15
+49/49 - 1s - 27ms/step - loss: 5.3652 - mae: 3.5665 - val_loss: 4.8441 - val_mae: 3.3068 - learning_rate: 0.0010
+Epoch 11/15
+49/49 - 1s - 25ms/step - loss: 5.3146 - mae: 3.5409 - val_loss: 5.5612 - val_mae: 3.6636 - learning_rate: 0.0010
+Epoch 12/15
+49/49 - 1s - 27ms/step - loss: 5.3296 - mae: 3.5538 - val_loss: 4.7884 - val_mae: 3.3013 - learning_rate: 0.0010
+Epoch 13/15
+49/49 - 1s - 26ms/step - loss: 5.0852 - mae: 3.4128 - val_loss: 4.9810 - val_mae: 3.3696 - learning_rate: 0.0010
+Epoch 14/15
+49/49 - 1s - 25ms/step - loss: 5.3574 - mae: 3.5617 - val_loss: 4.8336 - val_mae: 3.3017 - learning_rate: 0.0010
+Epoch 15/15
+49/49 - 1s - 26ms/step - loss: 5.1777 - mae: 3.4650 - val_loss: 4.6932 - val_mae: 3.2388 - learning_rate: 0.0010
+Epoch 1/60
+49/49 - 25s - 507ms/step - loss: 5.5237 - mae: 3.6506 - val_loss: 4.1143 - val_mae: 2.9235 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 4s - 91ms/step - loss: 4.5649 - mae: 3.1312 - val_loss: 3.9418 - val_mae: 2.8359 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 6s - 125ms/step - loss: 4.2482 - mae: 2.9669 - val_loss: 4.1742 - val_mae: 2.9435 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 5s - 92ms/step - loss: 4.3405 - mae: 3.0201 - val_loss: 3.5072 - val_mae: 2.6071 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 4s - 87ms/step - loss: 4.0281 - mae: 2.8604 - val_loss: 3.3817 - val_mae: 2.5292 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 4s - 88ms/step - loss: 4.1435 - mae: 2.9122 - val_loss: 3.4920 - val_mae: 2.6044 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 4s - 89ms/step - loss: 3.9272 - mae: 2.7939 - val_loss: 3.9438 - val_mae: 2.8393 - learning_rate: 1.0000e-04
+Epoch 8/60
+49/49 - 4s - 85ms/step - loss: 4.0955 - mae: 2.8917 - val_loss: 3.4546 - val_mae: 2.5761 - learning_rate: 1.0000e-04
+Epoch 9/60
+49/49 - 4s - 89ms/step - loss: 4.0713 - mae: 2.8616 - val_loss: 3.6082 - val_mae: 2.6690 - learning_rate: 1.0000e-04
+Epoch 10/60
+49/49 - 4s - 87ms/step - loss: 3.5952 - mae: 2.6199 - val_loss: 3.3821 - val_mae: 2.5495 - learning_rate: 5.0000e-05
+Epoch 11/60
+49/49 - 6s - 129ms/step - loss: 3.5414 - mae: 2.5892 - val_loss: 3.1087 - val_mae: 2.3826 - learning_rate: 5.0000e-05
+Epoch 12/60
+49/49 - 4s - 88ms/step - loss: 3.8402 - mae: 2.7423 - val_loss: 3.5853 - val_mae: 2.6201 - learning_rate: 5.0000e-05
+Epoch 13/60
+49/49 - 4s - 89ms/step - loss: 3.6073 - mae: 2.6255 - val_loss: 3.2407 - val_mae: 2.4503 - learning_rate: 5.0000e-05
+Epoch 14/60
+49/49 - 4s - 87ms/step - loss: 3.5086 - mae: 2.5774 - val_loss: 3.0498 - val_mae: 2.3415 - learning_rate: 5.0000e-05
+Epoch 15/60
+49/49 - 4s - 89ms/step - loss: 3.5468 - mae: 2.5909 - val_loss: 3.2571 - val_mae: 2.4641 - learning_rate: 5.0000e-05
+Epoch 16/60
+49/49 - 4s - 89ms/step - loss: 3.6300 - mae: 2.6322 - val_loss: 3.1597 - val_mae: 2.4270 - learning_rate: 5.0000e-05
+Epoch 17/60
+49/49 - 4s - 91ms/step - loss: 3.4273 - mae: 2.5326 - val_loss: 3.1976 - val_mae: 2.4287 - learning_rate: 5.0000e-05
+Epoch 18/60
+49/49 - 6s - 127ms/step - loss: 3.4532 - mae: 2.5430 - val_loss: 3.0766 - val_mae: 2.3716 - learning_rate: 5.0000e-05
+Epoch 19/60
+49/49 - 5s - 92ms/step - loss: 3.4009 - mae: 2.5114 - val_loss: 3.0569 - val_mae: 2.3635 - learning_rate: 2.5000e-05
+Epoch 20/60
+49/49 - 4s - 90ms/step - loss: 3.3434 - mae: 2.4851 - val_loss: 3.1002 - val_mae: 2.4026 - learning_rate: 2.5000e-05
+Epoch 21/60
+49/49 - 4s - 91ms/step - loss: 3.3343 - mae: 2.4801 - val_loss: 3.1519 - val_mae: 2.3736 - learning_rate: 2.5000e-05
+Epoch 22/60
+49/49 - 4s - 86ms/step - loss: 3.3600 - mae: 2.4911 - val_loss: 3.0757 - val_mae: 2.3720 - learning_rate: 2.5000e-05
+Epoch 23/60
+49/49 - 4s - 90ms/step - loss: 3.3940 - mae: 2.5152 - val_loss: 3.0796 - val_mae: 2.3721 - learning_rate: 1.2500e-05
+Epoch 24/60
+49/49 - 4s - 90ms/step - loss: 3.2534 - mae: 2.4301 - val_loss: 3.1039 - val_mae: 2.3976 - learning_rate: 1.2500e-05
+fold 0 done 168s  MAE 2.538
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+49/49 - 7s - 136ms/step - loss: 8.7454 - mae: 5.2907 - val_loss: 5.5123 - val_mae: 3.6423 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 1s - 27ms/step - loss: 6.5926 - mae: 4.2095 - val_loss: 5.4659 - val_mae: 3.6017 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 1s - 26ms/step - loss: 6.1251 - mae: 3.9599 - val_loss: 4.9442 - val_mae: 3.3307 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 1s - 26ms/step - loss: 5.8630 - mae: 3.8251 - val_loss: 4.7468 - val_mae: 3.2125 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 1s - 25ms/step - loss: 5.5328 - mae: 3.6568 - val_loss: 4.9360 - val_mae: 3.3495 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 1s - 25ms/step - loss: 5.5446 - mae: 3.6690 - val_loss: 4.4834 - val_mae: 3.0870 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 1s - 26ms/step - loss: 5.4644 - mae: 3.6184 - val_loss: 4.4640 - val_mae: 3.0813 - learning_rate: 0.0010
+Epoch 8/15
+49/49 - 1s - 25ms/step - loss: 5.3906 - mae: 3.5789 - val_loss: 4.6245 - val_mae: 3.1700 - learning_rate: 0.0010
+Epoch 9/15
+49/49 - 1s - 25ms/step - loss: 5.2543 - mae: 3.5051 - val_loss: 4.7399 - val_mae: 3.2311 - learning_rate: 0.0010
+Epoch 10/15
+49/49 - 1s - 26ms/step - loss: 5.2872 - mae: 3.5241 - val_loss: 4.1480 - val_mae: 2.9149 - learning_rate: 0.0010
+Epoch 11/15
+49/49 - 1s - 25ms/step - loss: 5.1736 - mae: 3.4700 - val_loss: 4.1885 - val_mae: 2.9174 - learning_rate: 0.0010
+Epoch 12/15
+49/49 - 1s - 26ms/step - loss: 5.1530 - mae: 3.4513 - val_loss: 4.1603 - val_mae: 2.8979 - learning_rate: 0.0010
+Epoch 13/15
+49/49 - 1s - 26ms/step - loss: 5.2197 - mae: 3.4957 - val_loss: 4.1548 - val_mae: 2.9223 - learning_rate: 0.0010
+Epoch 14/15
+49/49 - 1s - 26ms/step - loss: 5.1139 - mae: 3.4411 - val_loss: 4.3698 - val_mae: 3.0311 - learning_rate: 0.0010
+Epoch 15/15
+49/49 - 1s - 26ms/step - loss: 5.0673 - mae: 3.4171 - val_loss: 4.3102 - val_mae: 2.9989 - learning_rate: 0.0010
+Epoch 1/60
+49/49 - 19s - 393ms/step - loss: 7.4665 - mae: 4.6362 - val_loss: 4.9482 - val_mae: 3.3553 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 5s - 103ms/step - loss: 5.4305 - mae: 3.5949 - val_loss: 3.8734 - val_mae: 2.7466 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 5s - 101ms/step - loss: 4.3301 - mae: 3.0184 - val_loss: 3.9124 - val_mae: 2.7429 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 5s - 104ms/step - loss: 4.0135 - mae: 2.8478 - val_loss: 3.2513 - val_mae: 2.4170 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 7s - 136ms/step - loss: 4.2369 - mae: 2.9608 - val_loss: 4.3167 - val_mae: 2.9902 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 5s - 106ms/step - loss: 4.0365 - mae: 2.8515 - val_loss: 4.0099 - val_mae: 2.8433 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 5s - 106ms/step - loss: 3.8500 - mae: 2.7610 - val_loss: 3.3938 - val_mae: 2.4864 - learning_rate: 1.0000e-04
+Epoch 8/60
+49/49 - 5s - 112ms/step - loss: 3.8927 - mae: 2.7823 - val_loss: 3.3136 - val_mae: 2.4378 - learning_rate: 1.0000e-04
+Epoch 9/60
+49/49 - 5s - 109ms/step - loss: 3.6998 - mae: 2.6672 - val_loss: 3.4707 - val_mae: 2.5176 - learning_rate: 5.0000e-05
+Epoch 10/60
+49/49 - 6s - 113ms/step - loss: 3.6097 - mae: 2.6287 - val_loss: 3.0591 - val_mae: 2.2872 - learning_rate: 5.0000e-05
+Epoch 11/60
+49/49 - 7s - 144ms/step - loss: 3.5222 - mae: 2.5870 - val_loss: 3.1157 - val_mae: 2.3201 - learning_rate: 5.0000e-05
+Epoch 12/60
+49/49 - 6s - 112ms/step - loss: 3.5074 - mae: 2.5744 - val_loss: 3.3820 - val_mae: 2.4702 - learning_rate: 5.0000e-05
+Epoch 13/60
+49/49 - 5s - 108ms/step - loss: 3.5603 - mae: 2.6084 - val_loss: 3.1002 - val_mae: 2.3124 - learning_rate: 5.0000e-05
+Epoch 14/60
+49/49 - 6s - 113ms/step - loss: 3.4822 - mae: 2.5640 - val_loss: 3.4745 - val_mae: 2.5293 - learning_rate: 5.0000e-05
+Epoch 15/60
+49/49 - 5s - 108ms/step - loss: 3.4448 - mae: 2.5461 - val_loss: 3.0469 - val_mae: 2.2850 - learning_rate: 2.5000e-05
+Epoch 16/60
+49/49 - 5s - 107ms/step - loss: 3.4066 - mae: 2.5238 - val_loss: 3.1372 - val_mae: 2.3416 - learning_rate: 2.5000e-05
+Epoch 17/60
+49/49 - 7s - 139ms/step - loss: 3.4223 - mae: 2.5304 - val_loss: 3.2518 - val_mae: 2.3965 - learning_rate: 2.5000e-05
+Epoch 18/60
+49/49 - 5s - 111ms/step - loss: 3.4632 - mae: 2.5436 - val_loss: 3.1989 - val_mae: 2.3711 - learning_rate: 2.5000e-05
+Epoch 19/60
+49/49 - 5s - 108ms/step - loss: 3.3587 - mae: 2.4954 - val_loss: 3.1707 - val_mae: 2.3534 - learning_rate: 2.5000e-05
+Epoch 20/60
+49/49 - 5s - 110ms/step - loss: 3.3102 - mae: 2.4576 - val_loss: 3.1952 - val_mae: 2.3616 - learning_rate: 1.2500e-05
+Epoch 21/60
+49/49 - 5s - 106ms/step - loss: 3.3401 - mae: 2.4831 - val_loss: 3.4739 - val_mae: 2.5219 - learning_rate: 1.2500e-05
+Epoch 22/60
+49/49 - 6s - 114ms/step - loss: 3.3442 - mae: 2.4844 - val_loss: 3.4969 - val_mae: 2.5337 - learning_rate: 1.2500e-05
+Epoch 23/60
+49/49 - 7s - 136ms/step - loss: 3.2269 - mae: 2.4112 - val_loss: 3.2539 - val_mae: 2.3901 - learning_rate: 1.2500e-05
+Epoch 24/60
+49/49 - 5s - 109ms/step - loss: 3.2123 - mae: 2.4135 - val_loss: 3.0916 - val_mae: 2.3058 - learning_rate: 6.2500e-06
+Epoch 25/60
+49/49 - 5s - 107ms/step - loss: 3.3868 - mae: 2.5101 - val_loss: 3.2335 - val_mae: 2.3804 - learning_rate: 6.2500e-06
+fold 1 done 353s  MAE 2.641
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+49/49 - 8s - 169ms/step - loss: 8.7989 - mae: 5.3204 - val_loss: 6.7452 - val_mae: 4.2939 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 2s - 35ms/step - loss: 6.2134 - mae: 4.0058 - val_loss: 6.3308 - val_mae: 4.0564 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 2s - 35ms/step - loss: 5.8900 - mae: 3.8449 - val_loss: 6.1097 - val_mae: 3.9637 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 2s - 34ms/step - loss: 5.6265 - mae: 3.7140 - val_loss: 5.9692 - val_mae: 3.8975 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 2s - 31ms/step - loss: 5.4450 - mae: 3.6115 - val_loss: 6.2486 - val_mae: 4.0346 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 3s - 63ms/step - loss: 5.4798 - mae: 3.6268 - val_loss: 6.4141 - val_mae: 4.1301 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 3s - 55ms/step - loss: 5.4166 - mae: 3.5926 - val_loss: 5.6471 - val_mae: 3.6870 - learning_rate: 0.0010
+Epoch 8/15
+49/49 - 2s - 35ms/step - loss: 5.3240 - mae: 3.5539 - val_loss: 5.4222 - val_mae: 3.6111 - learning_rate: 0.0010
+Epoch 9/15
+49/49 - 2s - 31ms/step - loss: 5.1989 - mae: 3.4780 - val_loss: 5.4316 - val_mae: 3.6232 - learning_rate: 0.0010
+Epoch 10/15
+49/49 - 2s - 32ms/step - loss: 5.1686 - mae: 3.4659 - val_loss: 5.7641 - val_mae: 3.7965 - learning_rate: 0.0010
+Epoch 11/15
+49/49 - 1s - 30ms/step - loss: 5.1032 - mae: 3.4287 - val_loss: 5.5618 - val_mae: 3.6946 - learning_rate: 0.0010
+Epoch 12/15
+49/49 - 2s - 32ms/step - loss: 5.1174 - mae: 3.4366 - val_loss: 5.4841 - val_mae: 3.6559 - learning_rate: 0.0010
+Epoch 13/15
+49/49 - 3s - 52ms/step - loss: 5.0204 - mae: 3.3931 - val_loss: 5.5038 - val_mae: 3.6680 - learning_rate: 5.0000e-04
+Epoch 14/15
+49/49 - 2s - 32ms/step - loss: 4.9553 - mae: 3.3513 - val_loss: 5.3761 - val_mae: 3.6042 - learning_rate: 5.0000e-04
+Epoch 15/15
+49/49 - 2s - 32ms/step - loss: 4.9873 - mae: 3.3705 - val_loss: 5.2430 - val_mae: 3.5095 - learning_rate: 5.0000e-04
+Epoch 1/60
+49/49 - 23s - 466ms/step - loss: 6.0224 - mae: 3.9043 - val_loss: 4.9775 - val_mae: 3.3772 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 4s - 84ms/step - loss: 4.4564 - mae: 3.0830 - val_loss: 4.5718 - val_mae: 3.1540 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 4s - 85ms/step - loss: 4.3625 - mae: 3.0328 - val_loss: 4.5337 - val_mae: 3.1299 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 4s - 85ms/step - loss: 3.8854 - mae: 2.7836 - val_loss: 5.4133 - val_mae: 3.5500 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 4s - 86ms/step - loss: 3.8811 - mae: 2.7760 - val_loss: 4.3917 - val_mae: 3.0769 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 4s - 82ms/step - loss: 3.9087 - mae: 2.7895 - val_loss: 4.9465 - val_mae: 3.3226 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 6s - 118ms/step - loss: 3.7792 - mae: 2.7275 - val_loss: 4.1189 - val_mae: 2.9188 - learning_rate: 1.0000e-04
+Epoch 8/60
+49/49 - 4s - 88ms/step - loss: 3.6237 - mae: 2.6371 - val_loss: 4.0784 - val_mae: 2.8828 - learning_rate: 1.0000e-04
+Epoch 9/60
+49/49 - 4s - 85ms/step - loss: 3.7220 - mae: 2.6886 - val_loss: 3.9623 - val_mae: 2.8325 - learning_rate: 1.0000e-04
+Epoch 10/60
+49/49 - 4s - 86ms/step - loss: 3.6599 - mae: 2.6604 - val_loss: 4.2371 - val_mae: 2.9891 - learning_rate: 1.0000e-04
+Epoch 11/60
+49/49 - 4s - 84ms/step - loss: 3.7131 - mae: 2.6859 - val_loss: 4.7168 - val_mae: 3.2358 - learning_rate: 1.0000e-04
+Epoch 12/60
+49/49 - 4s - 92ms/step - loss: 3.5935 - mae: 2.6249 - val_loss: 4.0905 - val_mae: 2.9050 - learning_rate: 1.0000e-04
+Epoch 13/60
+49/49 - 4s - 79ms/step - loss: 3.5262 - mae: 2.5775 - val_loss: 4.4044 - val_mae: 3.0792 - learning_rate: 1.0000e-04
+Epoch 14/60
+49/49 - 4s - 79ms/step - loss: 3.4312 - mae: 2.5323 - val_loss: 3.9909 - val_mae: 2.8550 - learning_rate: 5.0000e-05
+Epoch 15/60
+49/49 - 5s - 109ms/step - loss: 3.4399 - mae: 2.5362 - val_loss: 4.1437 - val_mae: 2.9142 - learning_rate: 5.0000e-05
+Epoch 16/60
+49/49 - 4s - 82ms/step - loss: 3.3749 - mae: 2.5047 - val_loss: 4.5215 - val_mae: 3.1042 - learning_rate: 5.0000e-05
+Epoch 17/60
+49/49 - 4s - 75ms/step - loss: 3.3469 - mae: 2.4922 - val_loss: 4.4050 - val_mae: 3.0416 - learning_rate: 5.0000e-05
+Epoch 18/60
+49/49 - 4s - 77ms/step - loss: 3.3173 - mae: 2.4777 - val_loss: 3.9191 - val_mae: 2.8204 - learning_rate: 2.5000e-05
+Epoch 19/60
+49/49 - 4s - 76ms/step - loss: 3.2546 - mae: 2.4333 - val_loss: 4.3121 - val_mae: 2.9950 - learning_rate: 2.5000e-05
+Epoch 20/60
+49/49 - 4s - 74ms/step - loss: 3.2639 - mae: 2.4541 - val_loss: 4.1548 - val_mae: 2.9091 - learning_rate: 2.5000e-05
+Epoch 21/60
+49/49 - 4s - 77ms/step - loss: 3.1967 - mae: 2.4155 - val_loss: 3.8639 - val_mae: 2.7577 - learning_rate: 2.5000e-05
+Epoch 22/60
+49/49 - 4s - 72ms/step - loss: 3.1986 - mae: 2.4132 - val_loss: 4.1801 - val_mae: 2.9324 - learning_rate: 2.5000e-05
+Epoch 23/60
+49/49 - 4s - 75ms/step - loss: 3.1109 - mae: 2.3610 - val_loss: 3.9438 - val_mae: 2.8028 - learning_rate: 2.5000e-05
+Epoch 24/60
+49/49 - 5s - 105ms/step - loss: 3.1987 - mae: 2.4023 - val_loss: 4.2189 - val_mae: 2.9400 - learning_rate: 2.5000e-05
+Epoch 25/60
+49/49 - 4s - 74ms/step - loss: 3.1923 - mae: 2.4012 - val_loss: 4.0607 - val_mae: 2.8638 - learning_rate: 2.5000e-05
+Epoch 26/60
+49/49 - 4s - 73ms/step - loss: 3.1775 - mae: 2.3882 - val_loss: 4.1151 - val_mae: 2.9014 - learning_rate: 1.2500e-05
+Epoch 27/60
+49/49 - 4s - 75ms/step - loss: 3.0833 - mae: 2.3431 - val_loss: 4.3100 - val_mae: 2.9969 - learning_rate: 1.2500e-05
+Epoch 28/60
+49/49 - 4s - 77ms/step - loss: 3.2639 - mae: 2.4450 - val_loss: 3.9207 - val_mae: 2.7952 - learning_rate: 1.2500e-05
+Epoch 29/60
+49/49 - 3s - 71ms/step - loss: 3.2125 - mae: 2.4066 - val_loss: 3.8696 - val_mae: 2.7704 - learning_rate: 1.2500e-05
+Epoch 30/60
+49/49 - 3s - 66ms/step - loss: 3.1152 - mae: 2.3604 - val_loss: 3.9409 - val_mae: 2.8086 - learning_rate: 6.2500e-06
+Epoch 31/60
+49/49 - 3s - 62ms/step - loss: 3.1020 - mae: 2.3535 - val_loss: 4.0348 - val_mae: 2.8482 - learning_rate: 6.2500e-06
+fold 2 done 537s  MAE 2.531
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+49/49 - 9s - 181ms/step - loss: 9.1450 - mae: 5.4980 - val_loss: 5.0324 - val_mae: 3.3878 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 1s - 24ms/step - loss: 6.9145 - mae: 4.3792 - val_loss: 6.1364 - val_mae: 3.9943 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 1s - 23ms/step - loss: 6.5859 - mae: 4.2049 - val_loss: 5.1634 - val_mae: 3.4622 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 1s - 23ms/step - loss: 6.0150 - mae: 3.9099 - val_loss: 5.0777 - val_mae: 3.4302 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 1s - 23ms/step - loss: 5.8828 - mae: 3.8374 - val_loss: 5.0444 - val_mae: 3.4161 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 1s - 24ms/step - loss: 5.6503 - mae: 3.7265 - val_loss: 5.4614 - val_mae: 3.6296 - learning_rate: 5.0000e-04
+Epoch 7/15
+49/49 - 1s - 24ms/step - loss: 5.6927 - mae: 3.7405 - val_loss: 4.9813 - val_mae: 3.3909 - learning_rate: 5.0000e-04
+Epoch 8/15
+49/49 - 1s - 25ms/step - loss: 5.7161 - mae: 3.7677 - val_loss: 4.6885 - val_mae: 3.2409 - learning_rate: 5.0000e-04
+Epoch 9/15
+49/49 - 1s - 25ms/step - loss: 5.4781 - mae: 3.6316 - val_loss: 4.8190 - val_mae: 3.3161 - learning_rate: 5.0000e-04
+Epoch 10/15
+49/49 - 1s - 23ms/step - loss: 5.4754 - mae: 3.6172 - val_loss: 5.0960 - val_mae: 3.4561 - learning_rate: 5.0000e-04
+Epoch 11/15
+49/49 - 1s - 24ms/step - loss: 5.3963 - mae: 3.5822 - val_loss: 4.6438 - val_mae: 3.2191 - learning_rate: 5.0000e-04
+Epoch 12/15
+49/49 - 1s - 24ms/step - loss: 5.4231 - mae: 3.6043 - val_loss: 4.2703 - val_mae: 3.0113 - learning_rate: 5.0000e-04
+Epoch 13/15
+49/49 - 1s - 24ms/step - loss: 5.3759 - mae: 3.5710 - val_loss: 4.5671 - val_mae: 3.1734 - learning_rate: 5.0000e-04
+Epoch 14/15
+49/49 - 1s - 25ms/step - loss: 5.5048 - mae: 3.6372 - val_loss: 4.6060 - val_mae: 3.1951 - learning_rate: 5.0000e-04
+Epoch 15/15
+49/49 - 1s - 24ms/step - loss: 5.3858 - mae: 3.5755 - val_loss: 4.4710 - val_mae: 3.1292 - learning_rate: 5.0000e-04
+Epoch 1/60
+49/49 - 19s - 378ms/step - loss: 6.1651 - mae: 3.9759 - val_loss: 3.7938 - val_mae: 2.7379 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 5s - 94ms/step - loss: 4.5854 - mae: 3.1448 - val_loss: 3.6497 - val_mae: 2.6936 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 5s - 95ms/step - loss: 4.4395 - mae: 3.0584 - val_loss: 5.1383 - val_mae: 3.4392 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 5s - 96ms/step - loss: 4.3405 - mae: 3.0126 - val_loss: 3.7511 - val_mae: 2.6905 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 5s - 93ms/step - loss: 4.1388 - mae: 2.9200 - val_loss: 5.4674 - val_mae: 3.6297 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 6s - 128ms/step - loss: 4.2591 - mae: 2.9744 - val_loss: 4.5671 - val_mae: 3.1575 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 5s - 93ms/step - loss: 3.7800 - mae: 2.7112 - val_loss: 3.4693 - val_mae: 2.5534 - learning_rate: 1.0000e-04
+Epoch 8/60
+49/49 - 5s - 95ms/step - loss: 3.7056 - mae: 2.6735 - val_loss: 3.2571 - val_mae: 2.4577 - learning_rate: 1.0000e-04
+Epoch 9/60
+49/49 - 5s - 92ms/step - loss: 3.7286 - mae: 2.6768 - val_loss: 3.3774 - val_mae: 2.5233 - learning_rate: 1.0000e-04
+Epoch 10/60
+49/49 - 5s - 97ms/step - loss: 3.7703 - mae: 2.7074 - val_loss: 3.5105 - val_mae: 2.5807 - learning_rate: 1.0000e-04
+Epoch 11/60
+49/49 - 5s - 93ms/step - loss: 3.7701 - mae: 2.7177 - val_loss: 3.8425 - val_mae: 2.7837 - learning_rate: 1.0000e-04
+Epoch 12/60
+49/49 - 5s - 92ms/step - loss: 3.6218 - mae: 2.6302 - val_loss: 3.5751 - val_mae: 2.5935 - learning_rate: 1.0000e-04
+Epoch 13/60
+49/49 - 6s - 131ms/step - loss: 3.5633 - mae: 2.5953 - val_loss: 3.5630 - val_mae: 2.6116 - learning_rate: 5.0000e-05
+Epoch 14/60
+49/49 - 5s - 94ms/step - loss: 3.7166 - mae: 2.6710 - val_loss: 4.2319 - val_mae: 2.9665 - learning_rate: 5.0000e-05
+Epoch 15/60
+49/49 - 5s - 98ms/step - loss: 3.5901 - mae: 2.6094 - val_loss: 3.2870 - val_mae: 2.4539 - learning_rate: 5.0000e-05
+Epoch 16/60
+49/49 - 5s - 95ms/step - loss: 3.6509 - mae: 2.6510 - val_loss: 3.4964 - val_mae: 2.5685 - learning_rate: 5.0000e-05
+Epoch 17/60
+49/49 - 4s - 92ms/step - loss: 3.4626 - mae: 2.5454 - val_loss: 3.3916 - val_mae: 2.5249 - learning_rate: 5.0000e-05
+Epoch 18/60
+49/49 - 5s - 95ms/step - loss: 3.4211 - mae: 2.5254 - val_loss: 3.4068 - val_mae: 2.5077 - learning_rate: 5.0000e-05
+Epoch 19/60
+49/49 - 5s - 93ms/step - loss: 3.2912 - mae: 2.4448 - val_loss: 3.3295 - val_mae: 2.4779 - learning_rate: 5.0000e-05
+Epoch 20/60
+49/49 - 7s - 135ms/step - loss: 3.1588 - mae: 2.3692 - val_loss: 3.1915 - val_mae: 2.4028 - learning_rate: 2.5000e-05
+Epoch 21/60
+49/49 - 5s - 103ms/step - loss: 3.4531 - mae: 2.5346 - val_loss: 3.7354 - val_mae: 2.7018 - learning_rate: 2.5000e-05
+Epoch 22/60
+49/49 - 5s - 99ms/step - loss: 3.2933 - mae: 2.4495 - val_loss: 3.1890 - val_mae: 2.4124 - learning_rate: 2.5000e-05
+Epoch 23/60
+49/49 - 5s - 98ms/step - loss: 3.3181 - mae: 2.4701 - val_loss: 3.6182 - val_mae: 2.6237 - learning_rate: 2.5000e-05
+Epoch 24/60
+49/49 - 5s - 96ms/step - loss: 3.2741 - mae: 2.4247 - val_loss: 3.3283 - val_mae: 2.4768 - learning_rate: 2.5000e-05
+Epoch 25/60
+49/49 - 5s - 98ms/step - loss: 3.1423 - mae: 2.3661 - val_loss: 3.3399 - val_mae: 2.4743 - learning_rate: 1.2500e-05
+Epoch 26/60
+49/49 - 5s - 97ms/step - loss: 3.1082 - mae: 2.3467 - val_loss: 3.2738 - val_mae: 2.4377 - learning_rate: 1.2500e-05
+Epoch 27/60
+49/49 - 6s - 130ms/step - loss: 3.2206 - mae: 2.4162 - val_loss: 3.2742 - val_mae: 2.4297 - learning_rate: 1.2500e-05
+Epoch 28/60
+49/49 - 5s - 98ms/step - loss: 3.2395 - mae: 2.4166 - val_loss: 3.3733 - val_mae: 2.4962 - learning_rate: 1.2500e-05
+Epoch 29/60
+49/49 - 5s - 93ms/step - loss: 3.1857 - mae: 2.3949 - val_loss: 3.6142 - val_mae: 2.6283 - learning_rate: 6.2500e-06
+Epoch 30/60
+49/49 - 5s - 98ms/step - loss: 2.9732 - mae: 2.2688 - val_loss: 3.4249 - val_mae: 2.5251 - learning_rate: 6.2500e-06
+fold 3 done 729s  MAE 2.429
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+49/49 - 8s - 154ms/step - loss: 8.3142 - mae: 5.0771 - val_loss: 6.7308 - val_mae: 4.2750 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 1s - 27ms/step - loss: 6.5269 - mae: 4.1700 - val_loss: 5.9922 - val_mae: 3.8902 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 1s - 28ms/step - loss: 6.2886 - mae: 4.0450 - val_loss: 5.7863 - val_mae: 3.7697 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 3s - 57ms/step - loss: 5.8860 - mae: 3.8360 - val_loss: 5.8273 - val_mae: 3.8025 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 1s - 26ms/step - loss: 5.8238 - mae: 3.8138 - val_loss: 5.1956 - val_mae: 3.4764 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 1s - 27ms/step - loss: 5.6255 - mae: 3.7024 - val_loss: 4.9451 - val_mae: 3.3549 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 1s - 25ms/step - loss: 5.5913 - mae: 3.6810 - val_loss: 5.1111 - val_mae: 3.4220 - learning_rate: 0.0010
+Epoch 8/15
+49/49 - 1s - 27ms/step - loss: 5.4718 - mae: 3.6130 - val_loss: 4.7816 - val_mae: 3.2943 - learning_rate: 0.0010
+Epoch 9/15
+49/49 - 1s - 27ms/step - loss: 5.3962 - mae: 3.5742 - val_loss: 4.7821 - val_mae: 3.2656 - learning_rate: 0.0010
+Epoch 10/15
+49/49 - 1s - 25ms/step - loss: 5.3893 - mae: 3.5873 - val_loss: 4.7640 - val_mae: 3.2942 - learning_rate: 0.0010
+Epoch 11/15
+49/49 - 1s - 26ms/step - loss: 5.3356 - mae: 3.5513 - val_loss: 4.6878 - val_mae: 3.2095 - learning_rate: 0.0010
+Epoch 12/15
+49/49 - 1s - 27ms/step - loss: 5.3042 - mae: 3.5474 - val_loss: 4.6066 - val_mae: 3.2003 - learning_rate: 0.0010
+Epoch 13/15
+49/49 - 1s - 26ms/step - loss: 5.4673 - mae: 3.6186 - val_loss: 4.5874 - val_mae: 3.1747 - learning_rate: 0.0010
+Epoch 14/15
+49/49 - 1s - 26ms/step - loss: 5.1824 - mae: 3.4696 - val_loss: 4.6413 - val_mae: 3.1960 - learning_rate: 0.0010
+Epoch 15/15
+49/49 - 1s - 27ms/step - loss: 5.2947 - mae: 3.5342 - val_loss: 4.5890 - val_mae: 3.1604 - learning_rate: 0.0010
+Epoch 1/60
+49/49 - 19s - 380ms/step - loss: 6.0489 - mae: 3.9230 - val_loss: 3.7681 - val_mae: 2.7438 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 5s - 107ms/step - loss: 4.6826 - mae: 3.2125 - val_loss: 3.4616 - val_mae: 2.5675 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 5s - 101ms/step - loss: 4.2927 - mae: 3.0018 - val_loss: 3.5314 - val_mae: 2.5903 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 5s - 101ms/step - loss: 4.4937 - mae: 3.0965 - val_loss: 3.7419 - val_mae: 2.6832 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 5s - 103ms/step - loss: 3.9784 - mae: 2.8259 - val_loss: 3.4516 - val_mae: 2.5628 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 5s - 104ms/step - loss: 4.0268 - mae: 2.8527 - val_loss: 3.4351 - val_mae: 2.5312 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 5s - 104ms/step - loss: 3.8266 - mae: 2.7357 - val_loss: 3.3523 - val_mae: 2.4856 - learning_rate: 1.0000e-04
+Epoch 8/60
+49/49 - 7s - 133ms/step - loss: 4.0264 - mae: 2.8543 - val_loss: 3.1765 - val_mae: 2.3883 - learning_rate: 1.0000e-04
+Epoch 9/60
+49/49 - 5s - 102ms/step - loss: 4.1296 - mae: 2.9122 - val_loss: 3.8170 - val_mae: 2.7102 - learning_rate: 1.0000e-04
+Epoch 10/60
+49/49 - 5s - 99ms/step - loss: 3.7069 - mae: 2.6738 - val_loss: 3.5808 - val_mae: 2.6724 - learning_rate: 1.0000e-04
+Epoch 11/60
+49/49 - 5s - 99ms/step - loss: 3.8472 - mae: 2.7517 - val_loss: 4.0816 - val_mae: 2.8427 - learning_rate: 1.0000e-04
+Epoch 12/60
+49/49 - 5s - 103ms/step - loss: 3.6639 - mae: 2.6481 - val_loss: 3.2034 - val_mae: 2.4218 - learning_rate: 1.0000e-04
+Epoch 13/60
+49/49 - 5s - 108ms/step - loss: 3.4747 - mae: 2.5504 - val_loss: 3.2389 - val_mae: 2.4043 - learning_rate: 5.0000e-05
+Epoch 14/60
+49/49 - 7s - 147ms/step - loss: 3.4792 - mae: 2.5480 - val_loss: 3.1245 - val_mae: 2.3316 - learning_rate: 5.0000e-05
+Epoch 15/60
+49/49 - 6s - 114ms/step - loss: 3.6629 - mae: 2.6462 - val_loss: 3.1108 - val_mae: 2.3567 - learning_rate: 5.0000e-05
+Epoch 16/60
+49/49 - 5s - 111ms/step - loss: 3.3374 - mae: 2.4672 - val_loss: 3.1743 - val_mae: 2.4038 - learning_rate: 5.0000e-05
+Epoch 17/60
+49/49 - 5s - 111ms/step - loss: 3.4518 - mae: 2.5430 - val_loss: 3.0648 - val_mae: 2.3264 - learning_rate: 5.0000e-05
+Epoch 18/60
+49/49 - 5s - 110ms/step - loss: 3.6143 - mae: 2.6226 - val_loss: 3.1335 - val_mae: 2.3724 - learning_rate: 5.0000e-05
+Epoch 19/60
+49/49 - 5s - 110ms/step - loss: 3.4019 - mae: 2.5123 - val_loss: 3.0592 - val_mae: 2.3522 - learning_rate: 5.0000e-05
+Epoch 20/60
+49/49 - 7s - 144ms/step - loss: 3.4267 - mae: 2.5223 - val_loss: 3.1806 - val_mae: 2.3927 - learning_rate: 5.0000e-05
+Epoch 21/60
+49/49 - 6s - 116ms/step - loss: 3.4036 - mae: 2.5143 - val_loss: 3.1236 - val_mae: 2.3633 - learning_rate: 5.0000e-05
+Epoch 22/60
+49/49 - 6s - 115ms/step - loss: 3.2282 - mae: 2.4147 - val_loss: 3.1030 - val_mae: 2.3499 - learning_rate: 2.5000e-05
+Epoch 23/60
+49/49 - 6s - 114ms/step - loss: 3.3067 - mae: 2.4547 - val_loss: 3.1659 - val_mae: 2.3772 - learning_rate: 2.5000e-05
+Epoch 24/60
+49/49 - 5s - 109ms/step - loss: 3.3029 - mae: 2.4627 - val_loss: 3.4178 - val_mae: 2.5006 - learning_rate: 2.5000e-05
+Epoch 25/60
+49/49 - 6s - 115ms/step - loss: 3.3772 - mae: 2.5007 - val_loss: 3.0187 - val_mae: 2.3062 - learning_rate: 2.5000e-05
+Epoch 26/60
+49/49 - 7s - 149ms/step - loss: 3.3169 - mae: 2.4630 - val_loss: 3.0973 - val_mae: 2.3406 - learning_rate: 2.5000e-05
+Epoch 27/60
+49/49 - 6s - 113ms/step - loss: 3.2165 - mae: 2.4200 - val_loss: 3.0903 - val_mae: 2.3471 - learning_rate: 2.5000e-05
+Epoch 28/60
+49/49 - 6s - 122ms/step - loss: 3.2524 - mae: 2.4236 - val_loss: 3.1371 - val_mae: 2.3740 - learning_rate: 2.5000e-05
+Epoch 29/60
+49/49 - 6s - 116ms/step - loss: 3.1415 - mae: 2.3569 - val_loss: 3.3501 - val_mae: 2.4714 - learning_rate: 2.5000e-05
+Epoch 30/60
+49/49 - 5s - 111ms/step - loss: 3.1268 - mae: 2.3611 - val_loss: 3.0596 - val_mae: 2.3255 - learning_rate: 1.2500e-05
+Epoch 31/60
+49/49 - 5s - 111ms/step - loss: 3.0520 - mae: 2.3183 - val_loss: 3.0590 - val_mae: 2.3343 - learning_rate: 1.2500e-05
+Epoch 32/60
+49/49 - 7s - 139ms/step - loss: 3.1542 - mae: 2.3763 - val_loss: 2.9819 - val_mae: 2.2887 - learning_rate: 1.2500e-05
+Epoch 33/60
+49/49 - 6s - 114ms/step - loss: 3.1364 - mae: 2.3581 - val_loss: 3.2013 - val_mae: 2.4003 - learning_rate: 1.2500e-05
+Epoch 34/60
+49/49 - 5s - 110ms/step - loss: 3.1745 - mae: 2.3907 - val_loss: 3.2382 - val_mae: 2.4144 - learning_rate: 1.2500e-05
+Epoch 35/60
+49/49 - 6s - 116ms/step - loss: 3.0644 - mae: 2.3216 - val_loss: 3.1393 - val_mae: 2.3614 - learning_rate: 1.2500e-05
+Epoch 36/60
+49/49 - 5s - 109ms/step - loss: 3.0736 - mae: 2.3234 - val_loss: 3.0428 - val_mae: 2.3223 - learning_rate: 1.2500e-05
+Epoch 37/60
+49/49 - 6s - 116ms/step - loss: 3.0497 - mae: 2.3033 - val_loss: 3.0251 - val_mae: 2.3110 - learning_rate: 6.2500e-06
+Epoch 38/60
+49/49 - 7s - 152ms/step - loss: 2.9550 - mae: 2.2707 - val_loss: 3.0839 - val_mae: 2.3360 - learning_rate: 6.2500e-06
+Epoch 39/60
+49/49 - 6s - 116ms/step - loss: 3.0096 - mae: 2.3036 - val_loss: 3.0194 - val_mae: 2.3068 - learning_rate: 6.2500e-06
+Epoch 40/60
+49/49 - 6s - 118ms/step - loss: 3.0346 - mae: 2.3177 - val_loss: 3.0414 - val_mae: 2.3170 - learning_rate: 6.2500e-06
+Epoch 41/60
+49/49 - 6s - 127ms/step - loss: 2.9603 - mae: 2.2668 - val_loss: 3.0214 - val_mae: 2.3035 - learning_rate: 3.1250e-06
+Epoch 42/60
+49/49 - 6s - 127ms/step - loss: 3.1347 - mae: 2.3541 - val_loss: 3.0514 - val_mae: 2.3147 - learning_rate: 3.1250e-06
+fold 4 done 1017s  MAE 2.444
+{"per_photo": {"r2": 0.5990803837776184, "mae": 2.5166125297546387, "rmse": 3.299452510847503}, "per_baby": {"r2": 0.6740065813064575, "mae": 2.274770975112915, "rmse": 2.979587729693561, "risk_f1_macro": 0.5322220745671733, "risk_confusion_low_med_high": [[327, 51, 2], [51, 107, 9], [27, 133, 36]]}, "n_photos": 2205, "n_babies": 743, "photo_only": true, "seed": 1}
+total 1017s

@@ -1,0 +1,7 @@
+{
+  "weight": 0.5,
+  "weight_fitted": false,
+  "cnn": "results/cnn_light_mean_seed1",
+  "tabular": "results/boosted_seed1/boosted",
+  "calibration": "disjoint calibration patients; fixed blend"
+}

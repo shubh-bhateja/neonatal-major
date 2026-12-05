@@ -1,0 +1,79 @@
+{
+  "estimated_tsb_mg_dl": 3.1800613403320312,
+  "split_conformal95": [
+    0,
+    10.140350723266602
+  ],
+  "exceeds_research_referral_threshold": false,
+  "referral_threshold": 8.455543518066406,
+  "benchmark_target": "TSB >15 mg/dL, not an age-specific treatment threshold",
+  "quality": [
+    {
+      "window_ok": true,
+      "white_reference_ok": true,
+      "accepted": true,
+      "clipped_fraction": 0.0,
+      "sharpness": 88.36881256103516,
+      "window": [
+        151,
+        179,
+        402,
+        430
+      ],
+      "gains_bgr": [
+        1.02020202020202,
+        0.9901960784313725,
+        0.9901960784313725
+      ],
+      "preprocess_version": "card-v4.1"
+    },
+    {
+      "window_ok": true,
+      "white_reference_ok": true,
+      "accepted": true,
+      "clipped_fraction": 0.0,
+      "sharpness": 18.15566635131836,
+      "window": [
+        177,
+        124,
+        415,
+        372
+      ],
+      "gains_bgr": [
+        0.9914163090128756,
+        0.9871794871794872,
+        1.0221238938053097
+      ],
+      "preprocess_version": "card-v4.1"
+    },
+    {
+      "window_ok": true,
+      "white_reference_ok": true,
+      "accepted": true,
+      "clipped_fraction": 0.0,
+      "sharpness": 17.502180099487305,
+      "window": [
+        158,
+        196,
+        418,
+        430
+      ],
+      "gains_bgr": [
+        1.0014184397163122,
+        0.9971751412429379,
+        1.0014184397163122
+      ],
+      "preprocess_version": "card-v4.1"
+    }
+  ],
+  "quality_failed": false,
+  "model_variant": "cnn_mean",
+  "model_fold": 2,
+  "photo_pooling_weights": [
+    0.3333333432674408,
+    0.3333333432674408,
+    0.3333333432674408
+  ],
+  "statement": "Research prototype. Below-threshold predictions do not rule out hyperbilirubinemia. No treatment recommendation.",
+  "interval_limitation": "Marginal split-conformal coverage assumes exchangeability with calibration patients; no individual or new-population guarantee."
+}

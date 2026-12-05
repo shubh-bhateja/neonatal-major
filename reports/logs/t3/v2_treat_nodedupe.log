@@ -1,0 +1,9 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796217408.451872  596185 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796217410.923668  596185 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1796217412.820747  596185 cuda_platform.cc:57] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+=== Source Location Trace: ===
+external/xla/xla/stream_executor/cuda/cuda_status.cc:50
+
+{"treat": true, "dedupe": false, "seed": 42, "secs": 610, "rmse": 3.289369111256055, "mae": 2.6140754222869873, "r2": 0.6323119401931763, "patient_r2": 0.6330679655075073, "patient_mae": 2.6119511127471924, "acc": 0.7733333333333333, "f1_macro": 0.5678794647230548, "cm": [[228, 0, 0], [21, 0, 81], [0, 0, 120]]}

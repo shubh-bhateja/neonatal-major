@@ -1,0 +1,62 @@
+{
+  "mae": {
+    "mean": 2.100657494536254,
+    "sd": 0.01130464229455213
+  },
+  "rmse": {
+    "mean": 2.7460940826388516,
+    "sd": 0.012203720549113763
+  },
+  "r2": {
+    "mean": 0.7230935668725463,
+    "sd": 0.0024642635878337764
+  },
+  "sensitivity": {
+    "mean": 0.9591836734693878,
+    "sd": 0.013498731178900967
+  },
+  "specificity": {
+    "mean": 0.5258988421694089,
+    "sd": 0.019376128087245155
+  },
+  "precision": {
+    "mean": 0.42040850651703005,
+    "sd": 0.009428900448866762
+  },
+  "negative_predictive_value": {
+    "mean": 0.9730321749504868,
+    "sd": 0.008489502493404629
+  },
+  "referral_accuracy": {
+    "mean": 0.6401973979362943,
+    "sd": 0.013548379426237333
+  },
+  "referral_f1": {
+    "mean": 0.5845339984058457,
+    "sd": 0.009464553908752523
+  },
+  "referred_fraction": {
+    "mean": 0.6020637056976222,
+    "sd": 0.01577245027478413
+  },
+  "coverage95": {
+    "mean": 0.9488559892328399,
+    "sd": 0.00840511170713106
+  },
+  "mean_interval_width": {
+    "mean": 10.737034709128382,
+    "sd": 0.23692866958414704
+  },
+  "mean_error_above18": {
+    "mean": -3.796896916726667,
+    "sd": 0.16339859060555534
+  },
+  "n_independent_infants": 743,
+  "partitions": 3,
+  "missed_per_partition": [
+    5,
+    9,
+    10
+  ],
+  "interpretation": "Repeated internal evaluation of the same infants; no external validation. Model-family choice remains exploratory."
+}

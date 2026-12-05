@@ -1,0 +1,6 @@
+neural_fusion seed=2 fold=0 chosen=fusion_nn_160 MAE=2.257 R2=0.677 elapsed=4s
+neural_fusion seed=2 fold=1 chosen=fusion_nn_80 MAE=2.590 R2=0.571 elapsed=5s
+neural_fusion seed=2 fold=2 chosen=fusion_nn_160 MAE=2.398 R2=0.721 elapsed=8s
+neural_fusion seed=2 fold=3 chosen=fusion_nn_80 MAE=2.146 R2=0.693 elapsed=11s
+neural_fusion seed=2 fold=4 chosen=fusion_nn_80 MAE=2.381 R2=0.612 elapsed=14s
+COMPLETE neural_fusion {"mae": 2.354473478027179, "r2": 0.6610376092260815, "coverage95": 0.955585464333782, "sensitivity": 0.9336734693877551, "specificity": 0.4954296160877514}

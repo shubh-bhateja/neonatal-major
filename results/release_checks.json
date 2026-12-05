@@ -1,0 +1,11 @@
+{
+  "completed_runs": 44,
+  "outer_folds_per_run": 5,
+  "infants_per_run": 743,
+  "split_and_metric_audit_passed": true,
+  "tests_passed": 20,
+  "report_links_resolve": true,
+  "original_backup_zip_crc_passed": true,
+  "python_syntax_passed": true,
+  "ui_validation": "API health/invalid-input tests and successful multipart request; no completed interactive browser visual QA"
+}

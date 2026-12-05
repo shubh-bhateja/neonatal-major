@@ -1,0 +1,283 @@
+{
+  "source_rows": 2235,
+  "source_patients": 745,
+  "rows": 2205,
+  "patients": 743,
+  "duplicates": [
+    {
+      "sha256": "efd8387fb0c6b56d3675c5e69e4c1a0f1e922fe437256c5ce3aa62a9de63d259",
+      "images": [
+        "0012-1.jpg",
+        "0013-3.jpg"
+      ],
+      "cross_patient": true,
+      "removed": [
+        "0012-1.jpg",
+        "0013-3.jpg"
+      ]
+    },
+    {
+      "sha256": "6944d664bfef843af00c74425f6ac9de17df96944b53b4c2041b4f5f0d262dd1",
+      "images": [
+        "0012-2.jpg",
+        "0013-2.jpg"
+      ],
+      "cross_patient": true,
+      "removed": [
+        "0012-2.jpg",
+        "0013-2.jpg"
+      ]
+    },
+    {
+      "sha256": "190f062ff2c033dbc6c3f072c819323050bd413ae51d22fa6e90c45ea9ba882d",
+      "images": [
+        "0012-3.jpg",
+        "0013-1.jpg"
+      ],
+      "cross_patient": true,
+      "removed": [
+        "0012-3.jpg",
+        "0013-1.jpg"
+      ]
+    },
+    {
+      "sha256": "6bec294e32a22a0d787042c2784bc3d85b91437e75ff1699187972e7ec5ad037",
+      "images": [
+        "0102-3.jpg",
+        "0101-1.jpg"
+      ],
+      "cross_patient": true,
+      "removed": [
+        "0102-3.jpg",
+        "0101-1.jpg"
+      ]
+    },
+    {
+      "sha256": "6802e22579596ed6b7cf414999fb06735523d0571ec2741a02f949d207e88cec",
+      "images": [
+        "0279-1.jpg",
+        "0278-1.jpg"
+      ],
+      "cross_patient": true,
+      "removed": [
+        "0279-1.jpg",
+        "0278-1.jpg"
+      ]
+    },
+    {
+      "sha256": "a45b0d334d27ae1ce79d140201651255a62ecd6101c7283ab438644911482a97",
+      "images": [
+        "0279-2.jpg",
+        "0279-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0279-3.jpg"
+      ]
+    },
+    {
+      "sha256": "9ecd4eab04cf5279e4235fd37cd8ea19a58e8edb8dc516fc1bc0abe82213cb30",
+      "images": [
+        "0280-1.jpg",
+        "0280-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0280-2.jpg"
+      ]
+    },
+    {
+      "sha256": "f70c5cce228d32c668800f7c2ab7f25fba475ebafc66dbd697eb9c0ed95febd5",
+      "images": [
+        "0701-1.jpg",
+        "0701-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0701-2.jpg"
+      ]
+    },
+    {
+      "sha256": "5f75ac5a5ffd0d14785e4c14b138311dce65abba62f1198db0a09021cad360b5",
+      "images": [
+        "0730-2.jpg",
+        "0730-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0730-3.jpg"
+      ]
+    },
+    {
+      "sha256": "ea7e404262ae06291e654163e4467c7393423d8d8344606579288e8c480a5dfe",
+      "images": [
+        "0776-1.jpg",
+        "0776-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0776-2.jpg"
+      ]
+    },
+    {
+      "sha256": "ddcf579c079fe77ee48d34f2fef032565ba47aeec1c1b4aa8bbab5dfb10d5b23",
+      "images": [
+        "0829-2.jpg",
+        "0829-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0829-3.jpg"
+      ]
+    },
+    {
+      "sha256": "148a6c218b74ffd36d8184a196b2bf71ded1875967814ee71fb18a0926889090",
+      "images": [
+        "0834-3.jpg",
+        "0835-3.jpg"
+      ],
+      "cross_patient": true,
+      "removed": [
+        "0834-3.jpg",
+        "0835-3.jpg"
+      ]
+    },
+    {
+      "sha256": "c5d87584fb902962ad29c372607a578bf1522fa614549d3e2e79307c9178ff21",
+      "images": [
+        "0884-2.jpg",
+        "0884-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0884-3.jpg"
+      ]
+    },
+    {
+      "sha256": "c3ed5fc1085ff74054a31c23b4536832ed5c82a29a6378e19cb1372e1bc3ea52",
+      "images": [
+        "0946-2.jpg",
+        "0946-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0946-3.jpg"
+      ]
+    },
+    {
+      "sha256": "cc45ffe99fe035ee0e5321247510027b432a7900641c0407c66a624ab55510ca",
+      "images": [
+        "0963-1.jpg",
+        "0963-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0963-2.jpg"
+      ]
+    },
+    {
+      "sha256": "24a42be3f4035110f515fa88463e3b94f0741bc77c8adb4b24e79413bf71a07d",
+      "images": [
+        "0936-1.jpg",
+        "0936-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0936-2.jpg"
+      ]
+    },
+    {
+      "sha256": "4a748ff2e9df0e91c7836ddefdbf70a8de5ba7cf7ba434b5771437cf22cdb26f",
+      "images": [
+        "0965-1.jpg",
+        "0965-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0965-2.jpg"
+      ]
+    },
+    {
+      "sha256": "102b57f2e3822e4e52c008e18d4f3f2fe08347bd243ae55dcc1038f9c433855f",
+      "images": [
+        "0972-1.jpg",
+        "0972-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0972-2.jpg"
+      ]
+    },
+    {
+      "sha256": "6ac7f27e2e78312d1c976e6d2bdce2b28153b81a77f62750636253ebf08b428b",
+      "images": [
+        "0982-1.jpg",
+        "0982-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0982-2.jpg"
+      ]
+    },
+    {
+      "sha256": "547d361a5601e2e7a1454ebdc504ee0d628adec602e6055387a85bd6034fda85",
+      "images": [
+        "0988-1.jpg",
+        "0988-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0988-2.jpg"
+      ]
+    },
+    {
+      "sha256": "507f5f872aa344f59291a6c5c3aec5c237dd0b7dab987f94500b6c8dc8e56662",
+      "images": [
+        "0989-2.jpg",
+        "0989-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "0989-3.jpg"
+      ]
+    },
+    {
+      "sha256": "5b3e0794a5b8b1e4e009c226c4ba32e477cda92c3eb7b499623e8569c96413db",
+      "images": [
+        "1098-1.jpg",
+        "1098-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "1098-2.jpg"
+      ]
+    },
+    {
+      "sha256": "28ae300944b88a90e28d9d5c3c35bf49bc9c6c4fbbad014b39dde2549daa0649",
+      "images": [
+        "1284-1.jpg",
+        "1284-2.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "1284-2.jpg"
+      ]
+    },
+    {
+      "sha256": "bc5d28ffc4f2be92643fa1ce88379a7b716e6b619e99ed29093f7c886f15eb5b",
+      "images": [
+        "1349-2.jpg",
+        "1349-3.jpg"
+      ],
+      "cross_patient": false,
+      "removed": [
+        "1349-3.jpg"
+      ]
+    }
+  ],
+  "dropped_photos": 30,
+  "preprocess_version": "card-v4.1",
+  "quality_failures": 15,
+  "treatment_target_mismatches": 0,
+  "dataset_csv_sha256": "13b012ec0d1505a5a17a995dc7f9d3325bbad4ff893d38ec3702c646bade5af6"
+}

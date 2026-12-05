@@ -1,0 +1,33 @@
+{
+ "baby": "new",
+ "predicted_tsb": 1.62,
+ "likely_blood_tsb_95pct": [
+  -4.0,
+  7.7
+ ],
+ "risk": "Low",
+ "per_photo": [
+  1.5,
+  1.37,
+  2.01
+ ],
+ "photo_disagreement_sd": 0.34,
+ "blood_tsb": null,
+ "prediction_without_clinical": 5.78,
+ "prediction_from_clinical_only": 6.3,
+ "clinical_contribution": {
+  "gestational_age": -0.0033445358276367188,
+  "age_days": -4.869728088378906,
+  "weight": -0.02834606170654297,
+  "male": -0.08205902576446533
+ },
+ "yellowness_response": {
+  "-10": 0.1010357141494751,
+  "-5": -0.18737220764160156,
+  "0": 0.10752201080322266,
+  "5": 2.023149013519287,
+  "10": 5.558574676513672
+ },
+ "flag": "",
+ "note": ""
+}

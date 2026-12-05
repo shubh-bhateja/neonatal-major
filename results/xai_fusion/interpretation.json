@@ -1,0 +1,8 @@
+{
+  "method": "Each fold model explains only its outer test patients; entire colour-channel feature groups permuted together.",
+  "limitations": [
+    "Correlated features can hide importance.",
+    "Standard deviations summarize folds and permutations, not confidence intervals.",
+    "Importance is predictive association, not a causal clinical effect."
+  ]
+}

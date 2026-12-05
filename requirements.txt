@@ -1,0 +1,13 @@
+# Tested v4 research runtime (Python 3.11). Legacy v3 TensorFlow requirements remain in v3/requirements.txt.
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+scikit-learn==1.9.1
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+torch==2.15.0
+torchvision==0.29.2
+xgboost==3.2.0
+pytest==9.2.0

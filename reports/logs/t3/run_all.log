@@ -1,0 +1,24 @@
+[13:01:14] build_cache start
+[13:01:35] build_cache done
+[13:01:35] start feats
+[13:01:35] start probe_effb0
+[13:01:35] start probe_colour
+[13:01:37] end probe_colour rc=0
+[13:05:02] end feats rc=0
+[13:05:02] start v2_notreat_dedupe
+[13:05:02] start probe_frozen
+[13:05:07] end v2_notreat_dedupe rc=0
+[13:05:07] start v2_treat_orig
+[13:05:15] end v2_treat_orig rc=0
+[13:05:15] start probe_cnn
+[13:06:16] end probe_frozen rc=0
+[13:06:41] start v2_notreat_dedupe
+[13:06:53] end v2_notreat_dedupe
+[13:06:53] start v2_treat_nodedupe
+[13:07:04] end v2_treat_nodedupe
+[13:09:28] start v2_notreat_dedupe
+[13:16:47] end v2_notreat_dedupe
+[13:16:47] start v2_treat_nodedupe
+[13:25:42] start probe_effb0
+[13:28:08] end v2_treat_nodedupe
+[13:39:03] start probe_effb0

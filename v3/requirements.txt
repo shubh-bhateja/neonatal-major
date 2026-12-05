@@ -1,0 +1,9 @@
+# versions used for the reported v3 results (Python 3.12, CUDA GPU)
+tensorflow[and-cuda]==2.22.0
+keras==3.15.1
+numpy==2.5.5
+pandas==3.1.2
+opencv-python-headless==5.1.0.95
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2

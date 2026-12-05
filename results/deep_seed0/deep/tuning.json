@@ -1,0 +1,82 @@
+[
+  {
+    "fold": 0,
+    "candidate_mae": {
+      "fusion_nn_80": 3.256223356347336,
+      "fusion_nn_160": 3.1866328239440924,
+      "ridge_100": 3.5514229221223683,
+      "ridge_1000": 3.567893098841455,
+      "pca_rbf": 3.9008981641083023,
+      "mlp_64": 3.841129313387727
+    },
+    "selected": "fusion_nn_160",
+    "radius95": 6.583146667480468,
+    "referral_threshold": 11.059175491333008,
+    "n_calibration": 119,
+    "n_calibration_positive": 27
+  },
+  {
+    "fold": 1,
+    "candidate_mae": {
+      "fusion_nn_80": 2.3728363870319567,
+      "fusion_nn_160": 2.358645850733707,
+      "ridge_100": 2.554545146461673,
+      "ridge_1000": 2.4089908033080496,
+      "pca_rbf": 3.0116136452154705,
+      "mlp_64": 2.854431300992427
+    },
+    "selected": "fusion_nn_160",
+    "radius95": 6.945128631591796,
+    "referral_threshold": 9.754871368408203,
+    "n_calibration": 119,
+    "n_calibration_positive": 32
+  },
+  {
+    "fold": 2,
+    "candidate_mae": {
+      "fusion_nn_80": 2.678752675307424,
+      "fusion_nn_160": 2.745241745396663,
+      "ridge_100": 2.7441673962603903,
+      "ridge_1000": 2.7098811892783647,
+      "pca_rbf": 3.28064006095867,
+      "mlp_64": 3.4679094574262272
+    },
+    "selected": "fusion_nn_80",
+    "radius95": 7.871409606933594,
+    "referral_threshold": 10.17499828338623,
+    "n_calibration": 119,
+    "n_calibration_positive": 35
+  },
+  {
+    "fold": 3,
+    "candidate_mae": {
+      "fusion_nn_80": 2.5344033906857173,
+      "fusion_nn_160": 2.5318238019943236,
+      "ridge_100": 2.9664176421843593,
+      "ridge_1000": 2.753170698848441,
+      "pca_rbf": 3.380660816015858,
+      "mlp_64": 3.0780124858201408
+    },
+    "selected": "fusion_nn_160",
+    "radius95": 6.889617919921875,
+    "referral_threshold": 9.642412185668945,
+    "n_calibration": 119,
+    "n_calibration_positive": 35
+  },
+  {
+    "fold": 4,
+    "candidate_mae": {
+      "fusion_nn_80": 2.774335911870003,
+      "fusion_nn_160": 2.8343719383080805,
+      "ridge_100": 3.0759920649995416,
+      "ridge_1000": 2.700754896280326,
+      "pca_rbf": 3.401656800421442,
+      "mlp_64": 3.5861759255212484
+    },
+    "selected": "ridge_1000",
+    "radius95": 6.016852263330927,
+    "referral_threshold": 11.511752413758668,
+    "n_calibration": 119,
+    "n_calibration_positive": 26
+  }
+]

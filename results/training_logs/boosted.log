@@ -1,0 +1,12 @@
+boosted seed=0 fold=0 chosen=xgb_depth4_reg20 MAE=2.170 R2=0.652 elapsed=2s
+boosted seed=0 fold=1 chosen=xgb_depth3_reg10 MAE=2.310 R2=0.711 elapsed=3s
+boosted seed=0 fold=2 chosen=xgb_depth2_reg10 MAE=2.125 R2=0.765 elapsed=4s
+boosted seed=0 fold=3 chosen=xgb_depth2_reg10 MAE=2.139 R2=0.683 elapsed=6s
+boosted seed=0 fold=4 chosen=xgb_depth2_reg10 MAE=2.024 R2=0.713 elapsed=7s
+COMPLETE boosted {"mae": 2.1539015751026196, "r2": 0.7081063812478318, "coverage95": 0.946164199192463, "sensitivity": 0.9438775510204082, "specificity": 0.5374771480804388}
+boosted_multiview seed=0 fold=0 chosen=xgb_depth4_reg20 MAE=2.198 R2=0.670 elapsed=6s
+boosted_multiview seed=0 fold=1 chosen=xgb_depth2_reg10 MAE=2.277 R2=0.723 elapsed=10s
+boosted_multiview seed=0 fold=2 chosen=xgb_depth2_reg10 MAE=2.121 R2=0.766 elapsed=15s
+boosted_multiview seed=0 fold=3 chosen=xgb_depth3_reg10 MAE=2.236 R2=0.664 elapsed=21s
+boosted_multiview seed=0 fold=4 chosen=xgb_depth2_reg10 MAE=2.098 R2=0.697 elapsed=26s
+COMPLETE boosted_multiview {"mae": 2.186165715836259, "r2": 0.7081423379360496, "coverage95": 0.9448183041722745, "sensitivity": 0.9591836734693877, "specificity": 0.5411334552102377}

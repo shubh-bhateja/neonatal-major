@@ -1,0 +1,68 @@
+{
+  "n": 149,
+  "mae": 2.612295020764359,
+  "rmse": 3.433542467612434,
+  "r2": 0.546008957277914,
+  "bias": -0.0506866327931042,
+  "loa": [
+    -6.802391418401692,
+    6.701018152815484
+  ],
+  "mean_error_above18": -6.31807082112279,
+  "n_above18": 10,
+  "experimental_band_accuracy": 0.5436241610738255,
+  "experimental_band_macro_f1": 0.4379551820728292,
+  "experimental_band_confusion": [
+    [
+      50,
+      26,
+      1
+    ],
+    [
+      4,
+      29,
+      1
+    ],
+    [
+      5,
+      31,
+      2
+    ]
+  ],
+  "auc_above15": 0.677335229966809,
+  "coverage95": 0.9798657718120806,
+  "mean_interval_width": 16.639937485640676,
+  "coverage95_ci": [
+    0.9424807289353295,
+    0.9931292888135875
+  ],
+  "precision": 0.30158730158730157,
+  "negative_predictive_value": 1.0,
+  "referral_accuracy": 0.40939597315436244,
+  "referral_f1": 0.4634146341463415,
+  "referral_confusion": [
+    [
+      23,
+      88
+    ],
+    [
+      0,
+      38
+    ]
+  ],
+  "n_positive": 38,
+  "n_negative": 111,
+  "sensitivity": 1.0,
+  "specificity": 0.2072072072072072,
+  "sensitivity_ci": [
+    0.908190131774416,
+    0.9999999999999999
+  ],
+  "specificity_ci": [
+    0.14222917155917592,
+    0.29177314200001786
+  ],
+  "referred_fraction": 0.8456375838926175,
+  "missed": 0,
+  "highest_missed_tsb": null
+}

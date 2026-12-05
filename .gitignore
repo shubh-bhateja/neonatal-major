@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large model files (>100MB GitHub limit)
+*.h5
+*.keras
+*.weights.h5
+*.pkl
+
+# Dataset images (too large for GitHub)
+images/
+NeoJaundice/images/
+
+# Temporary files
+tempCodeRunnerFile.py
+~$*
+
+# Synopsis report
+final_synopsis_report.docx
+
+# v3 caches and run outputs
+NeoJaundice/cache/
+v3/outputs/
+
+# Full research artifacts are distributed in the GitHub release, not Git history.
+*.joblib
+*.pt
+*.pth
+*.npy
+*.zip
+.runtime/
+.pytest_cache/
+__pycache__/
+.venv/
+.release/
+backups/incomplete_attempts/

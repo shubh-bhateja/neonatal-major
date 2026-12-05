@@ -1,0 +1,6 @@
+gam seed=1 fold=0 chosen=spline_ridge_10.0 MAE=2.025 R2=0.737 elapsed=0s
+gam seed=1 fold=1 chosen=spline_ridge_100.0 MAE=2.114 R2=0.750 elapsed=0s
+gam seed=1 fold=2 chosen=spline_ridge_100.0 MAE=2.453 R2=0.658 elapsed=0s
+gam seed=1 fold=3 chosen=spline_ridge_10.0 MAE=2.282 R2=0.624 elapsed=0s
+gam seed=1 fold=4 chosen=spline_ridge_100.0 MAE=2.376 R2=0.689 elapsed=0s
+COMPLETE gam {"mae": 2.2497028653224422, "r2": 0.6959277827189697, "coverage95": 0.9515477792732167, "sensitivity": 0.9591836734693877, "specificity": 0.5009140767824497}

@@ -1,0 +1,34 @@
+{
+ "baby": "0823",
+ "predicted_tsb": 15.15,
+ "likely_blood_tsb_95pct": [
+  9.5,
+  21.2
+ ],
+ "risk": "High",
+ "blood_test_recommended": true,
+ "flag": "BLOOD TEST RECOMMENDED (pred >= 11.8; rule catches 90% of babies with TSB > 15 in CV)",
+ "per_photo": [
+  15.89,
+  14.23,
+  15.32
+ ],
+ "photo_disagreement_sd": 0.84,
+ "blood_tsb": 25.7,
+ "prediction_without_clinical": 15.3,
+ "prediction_from_clinical_only": 12.87,
+ "clinical_contribution": {
+  "gestational_age": 0.0002288818359375,
+  "age_days": -0.06647777557373047,
+  "weight": -0.011449813842773438,
+  "male": -0.025482177734375
+ },
+ "yellowness_response": {
+  "-10": -7.379550457000732,
+  "-5": -3.5829505920410156,
+  "0": 0.0,
+  "5": 1.7870798110961914,
+  "10": 2.851384162902832
+ },
+ "note": "NOTE: this baby was in the final model's training data; use CV results for honest accuracy."
+}

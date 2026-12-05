@@ -1,0 +1,9 @@
+{
+ "referral": {
+  "level": 15.0,
+  "target_sensitivity": 0.9,
+  "threshold": 11.778298666666666,
+  "cv_sensitivity": 0.8962585034013606,
+  "cv_specificity": 0.6099939061547837
+ }
+}

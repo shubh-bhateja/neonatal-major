@@ -1,0 +1,26 @@
+{
+  "seed": 1,
+  "folds": 5,
+  "modes": [
+    "boosted",
+    "boosted_multiview"
+  ],
+  "calibration_fraction": 0.2,
+  "tuning_fraction_of_proper": 0.2,
+  "alpha": 0.05,
+  "referral_level": 15.0,
+  "target_sensitivity": 0.95,
+  "protocol": "Outer grouped CV; inner tuning split; refit proper train; untouched calibration; untouched outer test",
+  "primary_endpoint": "patient MAE in mg/dL",
+  "secondary": [
+    "RMSE",
+    "R2",
+    "high TSB error",
+    "coverage",
+    "referral sensitivity/specificity"
+  ],
+  "note": "Exploratory internal validation; external validity and clinical safety not established",
+  "python": "3.11.15",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "feature_file_sha256": "8f539b141404b028ebcc67ccc24254f2fd819d0f5724448fa294b0c7480d4c46"
+}

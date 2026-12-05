@@ -1,0 +1,8 @@
+{
+  "new_minus_original_mae": -0.13877503418674633,
+  "bootstrap95": [
+    -0.2488106066248413,
+    -0.027327094612352724
+  ],
+  "note": "Paired patients; seed-0 outer folds aligned. Different model training/calibration protocols. Conditional OOF comparison, not independent external confirmation."
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "run": "results/boosted_seed0/boosted",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 2.82956427177794e-08
+  },
+  {
+    "run": "results/boosted_seed0/boosted_multiview",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 7.71690400469538e-09
+  },
+  {
+    "run": "results/boosted_seed1/boosted",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 9.98406468610824e-09
+  },
+  {
+    "run": "results/boosted_seed1/boosted_multiview",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 6.075862035714863e-09
+  },
+  {
+    "run": "results/boosted_seed2/boosted",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 3.855731733892753e-09
+  },
+  {
+    "run": "results/boosted_seed2/boosted_multiview",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 7.94857557551154e-09
+  },
+  {
+    "run": "results/cnn_light_attention_seed0",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_attention_seed1",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_attention_seed2",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_mean_lds_seed0",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_mean_lds_seed1",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_mean_lds_seed2",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_mean_seed0",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_mean_seed1",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/cnn_light_mean_seed2",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/deep_seed0/deep",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/deep_seed0/deep_colour",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/ensemble_seed0",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/ensemble_seed1",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/ensemble_seed2",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/gam_seed0/gam",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/gam_seed1/gam",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/gam_seed2/gam",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/neural_seed0/neural_fusion",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/neural_seed1/neural_fusion",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/neural_seed2/neural_fusion",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed0/age",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed0/clinical",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed0/colour",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed0/fusion",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed0/multiview",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed0/multiview_lds",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed1/age",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed1/clinical",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed1/colour",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed1/fusion",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed1/multiview",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed1/multiview_lds",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed2/age",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed2/clinical",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed2/colour",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed2/fusion",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed2/multiview",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  },
+  {
+    "run": "results/seed2/multiview_lds",
+    "patients": 743,
+    "split_disjoint": true,
+    "metrics_recomputed": true,
+    "numeric_tolerance": 1e-06,
+    "max_metric_roundtrip_error": 0.0
+  }
+]

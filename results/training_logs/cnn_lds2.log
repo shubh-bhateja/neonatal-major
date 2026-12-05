@@ -1,0 +1,37 @@
+START FOLD 0
+epoch 1 {'epoch': 1, 'train_loss': 0.8103838441893458, 'validation_mae': 2.473877550426282} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.2925186842912808, 'validation_mae': 2.574026346708599} seconds 16
+REFIT FOLD 0 selected_epochs 2
+epoch 1 {'epoch': 1, 'train_loss': 0.8712948054075241} seconds 3
+DONE FOLD 0 {"n": 149, "mae": 2.3220031981500204, "rmse": 3.008413167572415, "r2": 0.6514722204692861, "bias": 1.0957259261368104, "loa": [-4.414271092416544, 6.605722944690165], "mean_error_above18": -2.107739124298096, "n_above18": 10, "auc_above15": 0.8499288762446657, "coverage95": 0.9463087248322147, "mean_interval_width": 11.864502279550438, "coverage95_ci": [0.8976369864727979, 0.9725457573076633], "sensitivity": 0.9736842105263158, "specificity": 0.4774774774774775, "sensitivity_ci": [0.8650512388404787, 0.9953394123142312], "specificity_ci": [0.3868737253708906, 0.5695879910567399], "referred_fraction": 0.6375838926174496, "missed": 1, "highest_missed_tsb": 15.4} elapsed 35
+START FOLD 1
+epoch 1 {'epoch': 1, 'train_loss': 0.7003852711059153, 'validation_mae': 2.203360960107101} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.28774236468598247, 'validation_mae': 1.9286621123866035} seconds 18
+epoch 11 {'epoch': 11, 'train_loss': 0.24145944928750396, 'validation_mae': 1.9228510264346477} seconds 33
+REFIT FOLD 1 selected_epochs 8
+epoch 1 {'epoch': 1, 'train_loss': 0.6360667515546083} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.2918854393064976} seconds 18
+DONE FOLD 1 {"n": 149, "mae": 2.2947887715077244, "rmse": 2.9142382351993557, "r2": 0.6612826712532922, "bias": 0.28721870063935356, "loa": [-5.416049973180367, 5.990487374459074], "mean_error_above18": -4.0864770889282225, "n_above18": 14, "auc_above15": 0.8630733944954129, "coverage95": 0.9463087248322147, "mean_interval_width": 10.160542259600339, "coverage95_ci": [0.8976369864727979, 0.9725457573076633], "sensitivity": 0.925, "specificity": 0.5412844036697247, "sensitivity_ci": [0.8013576647568946, 0.9741639742254119], "specificity_ci": [0.4479295400173967, 0.6318283795811176], "referred_fraction": 0.5838926174496645, "missed": 3, "highest_missed_tsb": 15.7} elapsed 106
+START FOLD 2
+epoch 1 {'epoch': 1, 'train_loss': 1.027426996268332, 'validation_mae': 3.2682886796248587} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.37626777752302587, 'validation_mae': 2.445191120348478} seconds 18
+epoch 11 {'epoch': 11, 'train_loss': 0.27026005962397903, 'validation_mae': 2.2110386968913827} seconds 34
+REFIT FOLD 2 selected_epochs 9
+epoch 1 {'epoch': 1, 'train_loss': 0.9196944314986467} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.3719510205090046} seconds 21
+DONE FOLD 2 {"n": 149, "mae": 2.388219840414572, "rmse": 3.026610439653938, "r2": 0.7106287911388338, "bias": -0.7678438538672938, "loa": [-6.525274140687225, 4.989586432952638], "mean_error_above18": -4.7441837719508575, "n_above18": 14, "auc_above15": 0.9171583087512292, "coverage95": 0.9664429530201343, "mean_interval_width": 12.43800875324531, "coverage95_ci": [0.9238562145096428, 0.9855828936518919], "sensitivity": 1.0, "specificity": 0.4247787610619469, "sensitivity_ci": [0.9035813714055363, 1.0], "specificity_ci": [0.33758875583527986, 0.5169149436941111], "referred_fraction": 0.6778523489932886, "missed": 0, "highest_missed_tsb": null} elapsed 191
+START FOLD 3
+epoch 1 {'epoch': 1, 'train_loss': 0.8709127376787364, 'validation_mae': 2.5542302578687672} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.29645883454941213, 'validation_mae': 2.4395955950021744} seconds 23
+REFIT FOLD 3 selected_epochs 2
+epoch 1 {'epoch': 1, 'train_loss': 0.8071784783154726} seconds 3
+DONE FOLD 3 {"n": 148, "mae": 2.073503315126574, "rmse": 2.769882187573037, "r2": 0.71907629606639, "bias": -0.21332642323261974, "loa": [-5.6445503472818, 5.2178975008165605], "mean_error_above18": -3.6640766334533694, "n_above18": 10, "auc_above15": 0.8536814867090097, "coverage95": 0.9256756756756757, "mean_interval_width": 10.712168838526752, "coverage95_ci": [0.8718185946578065, 0.957994296884485], "sensitivity": 1.0, "specificity": 0.48623853211009177, "sensitivity_ci": [0.9103331462924287, 1.0], "specificity_ci": [0.3944870810519803, 0.578926945748515], "referred_fraction": 0.6418918918918919, "missed": 0, "highest_missed_tsb": null} elapsed 234
+START FOLD 4
+epoch 1 {'epoch': 1, 'train_loss': 0.8901170929893851, 'validation_mae': 2.683300845821698} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.29215091024525464, 'validation_mae': 2.2235558877388635} seconds 22
+epoch 11 {'epoch': 11, 'train_loss': 0.23482782626524568, 'validation_mae': 2.278800813357035} seconds 40
+REFIT FOLD 4 selected_epochs 6
+epoch 1 {'epoch': 1, 'train_loss': 0.8490049723535776} seconds 3
+epoch 6 {'epoch': 6, 'train_loss': 0.3163069747388363} seconds 21
+DONE FOLD 4 {"n": 148, "mae": 2.272401836756113, "rmse": 2.9058941091710033, "r2": 0.6667125361879579, "bias": -0.07506045521916571, "loa": [-5.788045865592603, 5.637924955154271], "mean_error_above18": -3.590716639432039, "n_above18": 11, "auc_above15": 0.8318936877076412, "coverage95": 0.9527027027027027, "mean_interval_width": 11.459711120579692, "coverage95_ci": [0.9055964228314368, 0.9769030015071909], "sensitivity": 0.9069767441860465, "specificity": 0.5714285714285714, "sensitivity_ci": [0.783972963587464, 0.9632283593682872], "specificity_ci": [0.4759032494751174, 0.6619118823921526], "referred_fraction": 0.5675675675675675, "missed": 4, "highest_missed_tsb": 17.2} elapsed 305
+COMPLETE {"n": 743, "mae": 2.2704451173343374, "rmse": 2.9266697963399193, "r2": 0.6854831234685719, "bias": 0.06590680639644331, "loa": [-5.6727744443325605, 5.8045880571254465], "mean_error_above18": -3.743140553619902, "n_above18": 59, "auc_above15": 0.8538130060067903, "coverage95": 0.9475100942126514, "mean_interval_width": 11.32763549732809, "coverage95_ci": [0.9290492504544048, 0.9613673060261012], "sensitivity": 0.9591836734693877, "specificity": 0.4990859232175503, "sensitivity_ci": [0.9215389666644423, 0.9791750346354747], "specificity_ci": [0.45733772307445847, 0.5408468725401474], "referred_fraction": 0.6218034993270525, "missed": 8, "highest_missed_tsb": 17.2, "bootstrap95": {"mae": [2.1375788048330904, 2.407345050116086], "rmse": [2.754898313724469, 3.1063635221572103], "r2": [0.6411327100210462, 0.7227866806286976]}}

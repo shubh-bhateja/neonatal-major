@@ -1,0 +1,4 @@
+EfficientNetB0 ImageNet initialization used by torchvision IMAGENET1K_V1.
+Source: https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth
+The unmodified pretrained state dictionary is bundled to make the research pipeline reproducible offline after Python dependencies are installed.
+This is not a neonatal model and does not constitute independent clinical validation.

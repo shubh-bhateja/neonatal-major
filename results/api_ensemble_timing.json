@@ -1,0 +1,8 @@
+{
+  "http_status": 200,
+  "seconds": 38.773337,
+  "model": "ensemble_seed0/fold0",
+  "patient": "0003",
+  "purpose": "Local multipart API integration smoke test; not held-out performance evidence for this fold",
+  "latency_note": "One request including model loading and cloud-backed file reads; not a stable compute-only benchmark or a response-time guarantee"
+}

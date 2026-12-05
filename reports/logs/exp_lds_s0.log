@@ -1,0 +1,78 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+dataset: 2205 photos, 743 babies (30 duplicate photos dropped)
+Epoch 1/15
+49/49 - 12s - 241ms/step - loss: 9.7580 - mae: 5.3757 - val_loss: 5.4973 - val_mae: 3.6289 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 2s - 43ms/step - loss: 7.3467 - mae: 4.1452 - val_loss: 5.4283 - val_mae: 3.6098 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 1s - 30ms/step - loss: 6.8307 - mae: 3.9413 - val_loss: 5.1198 - val_mae: 3.4395 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 2s - 32ms/step - loss: 6.2635 - mae: 3.7067 - val_loss: 4.1904 - val_mae: 2.9503 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 1s - 30ms/step - loss: 6.1192 - mae: 3.6425 - val_loss: 5.7350 - val_mae: 3.7287 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 1s - 29ms/step - loss: 5.5421 - mae: 3.4014 - val_loss: 4.3269 - val_mae: 3.0236 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 1s - 29ms/step - loss: 5.4175 - mae: 3.3389 - val_loss: 4.7155 - val_mae: 3.2263 - learning_rate: 0.0010
+Epoch 8/15
+49/49 - 2s - 33ms/step - loss: 5.4055 - mae: 3.3332 - val_loss: 4.6001 - val_mae: 3.1569 - learning_rate: 0.0010
+Epoch 9/15
+49/49 - 5s - 94ms/step - loss: 5.0310 - mae: 3.1857 - val_loss: 3.7190 - val_mae: 2.6958 - learning_rate: 5.0000e-04
+Epoch 10/15
+49/49 - 2s - 33ms/step - loss: 5.0592 - mae: 3.1745 - val_loss: 4.0012 - val_mae: 2.8520 - learning_rate: 5.0000e-04
+Epoch 11/15
+49/49 - 2s - 35ms/step - loss: 5.0442 - mae: 3.1403 - val_loss: 4.1095 - val_mae: 2.9121 - learning_rate: 5.0000e-04
+Epoch 12/15
+49/49 - 2s - 34ms/step - loss: 4.9456 - mae: 3.1275 - val_loss: 5.2562 - val_mae: 3.4915 - learning_rate: 5.0000e-04
+Epoch 13/15
+49/49 - 2s - 32ms/step - loss: 4.9912 - mae: 3.1413 - val_loss: 3.7783 - val_mae: 2.7256 - learning_rate: 5.0000e-04
+Epoch 14/15
+49/49 - 1s - 30ms/step - loss: 4.8300 - mae: 3.0747 - val_loss: 4.2149 - val_mae: 2.9721 - learning_rate: 2.5000e-04
+Epoch 15/15
+49/49 - 2s - 36ms/step - loss: 4.7944 - mae: 3.0783 - val_loss: 4.0311 - val_mae: 2.8641 - learning_rate: 2.5000e-04
+Epoch 1/60
+49/49 - 73s - 1s/step - loss: 5.4605 - mae: 3.4082 - val_loss: 5.0093 - val_mae: 3.3837 - learning_rate: 1.0000e-04
+Epoch 2/60
+49/49 - 4s - 90ms/step - loss: 4.2799 - mae: 2.8483 - val_loss: 3.2885 - val_mae: 2.4946 - learning_rate: 1.0000e-04
+Epoch 3/60
+49/49 - 4s - 90ms/step - loss: 4.2226 - mae: 2.8195 - val_loss: 3.5078 - val_mae: 2.6002 - learning_rate: 1.0000e-04
+Epoch 4/60
+49/49 - 12s - 242ms/step - loss: 4.0957 - mae: 2.7623 - val_loss: 3.6008 - val_mae: 2.6522 - learning_rate: 1.0000e-04
+Epoch 5/60
+49/49 - 4s - 90ms/step - loss: 4.0520 - mae: 2.7261 - val_loss: 3.7587 - val_mae: 2.7288 - learning_rate: 1.0000e-04
+Epoch 6/60
+49/49 - 5s - 101ms/step - loss: 3.8899 - mae: 2.6768 - val_loss: 4.0029 - val_mae: 2.8730 - learning_rate: 1.0000e-04
+Epoch 7/60
+49/49 - 4s - 88ms/step - loss: 3.7770 - mae: 2.6032 - val_loss: 4.0553 - val_mae: 2.8836 - learning_rate: 5.0000e-05
+Epoch 8/60
+49/49 - 12s - 235ms/step - loss: 3.7513 - mae: 2.6116 - val_loss: 3.8238 - val_mae: 2.7641 - learning_rate: 5.0000e-05
+Epoch 9/60
+49/49 - 5s - 98ms/step - loss: 3.5552 - mae: 2.5249 - val_loss: 3.9058 - val_mae: 2.8005 - learning_rate: 5.0000e-05
+Epoch 10/60
+49/49 - 8s - 154ms/step - loss: 3.5654 - mae: 2.4833 - val_loss: 4.4578 - val_mae: 3.1185 - learning_rate: 5.0000e-05
+Epoch 11/60
+49/49 - 4s - 91ms/step - loss: 3.6049 - mae: 2.5056 - val_loss: 3.7780 - val_mae: 2.7290 - learning_rate: 2.5000e-05
+Epoch 12/60
+49/49 - 4s - 86ms/step - loss: 3.5958 - mae: 2.5252 - val_loss: 3.5835 - val_mae: 2.6360 - learning_rate: 2.5000e-05
+fold 0 done 188s  MAE 2.600
+/home/trijya-8/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+49/49 - 10s - 197ms/step - loss: 9.2330 - mae: 5.3224 - val_loss: 7.2438 - val_mae: 4.5721 - learning_rate: 0.0010
+Epoch 2/15
+49/49 - 5s - 95ms/step - loss: 6.9054 - mae: 4.0509 - val_loss: 6.6303 - val_mae: 4.2052 - learning_rate: 0.0010
+Epoch 3/15
+49/49 - 4s - 76ms/step - loss: 6.5489 - mae: 3.9002 - val_loss: 5.6455 - val_mae: 3.7416 - learning_rate: 0.0010
+Epoch 4/15
+49/49 - 2s - 40ms/step - loss: 6.0359 - mae: 3.6518 - val_loss: 5.1855 - val_mae: 3.4914 - learning_rate: 0.0010
+Epoch 5/15
+49/49 - 2s - 36ms/step - loss: 5.7549 - mae: 3.5449 - val_loss: 4.5282 - val_mae: 3.1345 - learning_rate: 0.0010
+Epoch 6/15
+49/49 - 2s - 34ms/step - loss: 5.5030 - mae: 3.4553 - val_loss: 5.4849 - val_mae: 3.6094 - learning_rate: 0.0010
+Epoch 7/15
+49/49 - 2s - 34ms/step - loss: 5.3187 - mae: 3.3945 - val_loss: 5.2203 - val_mae: 3.4874 - learning_rate: 0.0010
+Epoch 8/15

@@ -1,0 +1,11 @@
+{
+  "backbone": "torchvision.efficientnet_b0",
+  "weights": "IMAGENET1K_V1",
+  "frozen": true,
+  "size": 160,
+  "normalization": "ImageNet mean/std",
+  "seconds": 104.32168698310852,
+  "torch": "2.15.0",
+  "metadata_sha256": "9cc54cd4b29e6c5ac4508c7f3d95b676cc0415f83d0f0d1145e62cce5e516aa1",
+  "provenance_note": "Metadata fingerprint recorded at release; metadata was unchanged during feature generation and training."
+}

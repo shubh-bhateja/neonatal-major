@@ -1,0 +1,9 @@
+preprocessed 0/2205
+preprocessed 300/2205
+preprocessed 600/2205
+preprocessed 900/2205
+preprocessed 1200/2205
+preprocessed 1500/2205
+preprocessed 1800/2205
+preprocessed 2100/2205
+{"source_rows": 2235, "source_patients": 745, "rows": 2205, "patients": 743, "dropped_photos": 30, "preprocess_version": "card-v4.1", "quality_failures": 15, "treatment_target_mismatches": 0, "dataset_csv_sha256": "13b012ec0d1505a5a17a995dc7f9d3325bbad4ff893d38ec3702c646bade5af6"}

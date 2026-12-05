@@ -1,0 +1,8 @@
+{
+  "weight": 0.5,
+  "radius": 6.1363103866577156,
+  "threshold": 8.307512521743774,
+  "fold": 3,
+  "cnn": "../../cnn_light_mean_seed1/fold3",
+  "tabular": "../../boosted_seed1/boosted/fold3/model.joblib"
+}

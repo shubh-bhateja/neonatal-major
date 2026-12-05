@@ -1,0 +1,50 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796224881.244672  753322 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796224883.264781  753322 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1796224890.762337  753322 cuda_executor.cc:1365] [0] Failed to allocate device memory of 4.88GiB (5242880000 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: === 
+external/xla/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla/xla/stream_executor/cuda/cuda_device_allocator.cc:230
+external/xla/xla/stream_executor/cuda/cuda_device_allocator.cc:487
+
+E0000 00:00:1796224890.763841  753322 cuda_executor.cc:1365] [0] Failed to allocate device memory of 4.39GiB (4718592000 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: === 
+external/xla/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla/xla/stream_executor/cuda/cuda_device_allocator.cc:230
+external/xla/xla/stream_executor/cuda/cuda_device_allocator.cc:487
+
+E0000 00:00:1796224890.941739  753322 util.cc:131] oneDNN supports DT_HALF only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_1', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+dataset: 2205 photos, 743 babies (30 duplicate photos dropped)
+fold 0 explained
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_3', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+fold 1 explained
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_5', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+fold 2 explained
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_7', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+fold 3 explained
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_9', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+fold 4 explained
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_3', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_5', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_1', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_1', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_1', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_9', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_5', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+/home/trijya-3/major_jaundice/.venv/lib/python3.12/site-packages/keras/src/saving/saving_lib.py:869: UserWarning: Skipping variable loading for optimizer 'adam_w_3', because it has 244 variables whereas the saved optimizer has 248 variables. 
+  saveable.load_own_variables(store)
+{"bland_altman": {"bias": -0.20389608461911166, "loa_low": -6.029735018503867, "loa_high": 5.621942849265643}, "yellowness": {"b* (yellow)": {"-10": -5.234529495239258, "-5": -2.9002432823181152, "0": 0.0, "5": 2.367799997329712, "10": 3.9391350746154785}, "L* (lightness)": {"-10": 0.9145323038101196, "-5": 0.4695039689540863, "0": 0.0, "5": -0.518247127532959, "10": -1.0211857557296753}, "a* (red)": {"-10": -0.17938518524169922, "-5": 0.11231887340545654, "0": 0.0, "5": -0.4086010456085205, "10": -1.0849977731704712}}, "clinical": {"gestational_age": 0.03322254126857951, "age_days": 0.5431120645076911, "weight": 0.021906513168948826, "male": -0.010006875782920411}, "modality": {"full": 2.490574671882102, "no_photo": 3.6926321126366313, "no_clinical": 3.1516827629477424}, "uncertainty": {"spearman_spread_vs_error": 0.04305655304384255, "mae_most_consistent_80pct": 2.289726800059584, "mae_least_consistent_20pct": 2.331513471700224, "spread_threshold_mgdl": 1.8525806281130996}}

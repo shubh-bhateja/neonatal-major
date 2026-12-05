@@ -1,0 +1,6 @@
+{
+ "spearman_spread_vs_error": 0.04305655304384255,
+ "mae_most_consistent_80pct": 2.289726800059584,
+ "mae_least_consistent_20pct": 2.331513471700224,
+ "spread_threshold_mgdl": 1.8525806281130996
+}

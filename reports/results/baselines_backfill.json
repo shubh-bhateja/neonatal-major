@@ -1,0 +1,21 @@
+{
+ "clinical_only": {
+  "r2": 0.395,
+  "mae": 3.08
+ },
+ "clinical_plus_Treatment": {
+  "r2": 0.772,
+  "mae": 1.905
+ },
+ "age_only": {
+  "r2": 0.42,
+  "mae": 2.993
+ },
+ "bstar_spearman": {
+  "raw": 0.507,
+  "chroma_white": 0.582,
+  "white_level": 0.609
+ },
+ "n_babies": 743,
+ "note": "deduped data, v3 seed-0 folds, per baby, HistGBR"
+}
